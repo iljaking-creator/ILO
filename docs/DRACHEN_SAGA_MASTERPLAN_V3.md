@@ -316,3 +316,23 @@ hand-inked Japanese manga artwork turned into TV anime key animation: G-pen and 
 - Druckwelle startet an der Faust.
 - Drache mit sichtbarem Hals und Körper, kein schwebender Kopf.
 - Er ist groß im Bild (halbnah), nicht winzig.
+
+## 15. Ergebnis Stiltest V4 (15 Credits, Kontostand 838,62)
+
+**Dateien:**
+- Schlüsselbilder: `entwuerfe/startbilder/v4_k1_ausholen.png` (Job 3f3fb086), `v4_k2_verfehlt.png` (Job 23add523)
+- Varianten: `entwuerfe/video/stiltest_v4/`
+
+| Variante | Neue Zeichnungen | Beobachtung |
+| --- | --- | --- |
+| 1 Düsteres Sakuga, 12/s (7c23a045) | 48 | ein Smear-Bild, dann **Sprung** in die Endkomposition |
+| **2 Schraffur, 12/s (8ae4affa)** | 47 | **echte Zwischenposen**: Ausholen → Smear → gestreckte Faust, Drache taucht weg → Druckwelle → Wolken reißen. Bester Bewegungsablauf. |
+| 3 Düsteres Sakuga, 24/s (c66b5162) | 95 | flüssiger Smear, aber ebenfalls Sprung zur Endkomposition |
+
+**Erkenntnisse:**
+- **L1:** Start- und Endbild müssen **dieselbe Kameraeinstellung** haben (nur Posen ändern sich). Sonst „springt“ das Modell (K1 nah/Drache groß → K2 weiter weg).
+- **L2:** Zu lange Haltephasen (Ausholen ~1,4 s, Ende ~2 s fast still). Besser:
+  - 3-s-Clips
+  - Endbild = Moment höchster Action
+  - Halten im Schnitt kürzen
+- **L3:** Der Manga-Look der Schlüsselbilder (Schraffur, Rasterton, Tusche) bleibt im Video erhalten → wirkt deutlich weniger nach KI.
