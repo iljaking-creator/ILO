@@ -60,7 +60,7 @@ Ehrlich: Die Referenzen sind echte, von Studios gezeichnete Kinofilm-Szenen. KI 
 | Folge | Länge | Inhalt |
 | --- | --- | --- |
 | 1 „Das Erwachen“ | ~35 s | Schritte → Auge → Ausbruch → Kuppel-Schild → verfehlter Schlag spaltet den Himmel → Seedrache niedergeschlagen, Wassersäule → Brüllen des Himmelsdrachen (Silhouette) |
-| 2 „Der Schwarm“ | ~35 s | Himmelsdrache brüllt → Schwarm → reine Kampfkunst, Mini-Drachen springen übers Wasser und versinken → Drache gegen Klippe → Blickduell; Meister schaut einmal von hinten zu |
+| 2 „Der Schwarm“ | ~35 s | Himmelsdrache brüllt → Schwarm → reine Kampfkunst, Mini-Drachen springen übers Wasser und versinken → Drache gegen Klippe → Blickduell (Meister: verschoben nach Folge 1, siehe MANGA_FOLGE1_V2.md §11) |
 | 3 „Das Gleichgewicht“ | ~40 s | Die Drachen prallen aufeinander → 70 % Kraft → er beruhigt beide → Gleichgewicht zwischen Meer und Himmel |
 | **Gesamt** | **~110 s** | |
 

@@ -6,7 +6,7 @@ import sys, textwrap
 from PIL import Image, ImageDraw, ImageFont
 
 # (rect x0,y0,x1,y1 in 0..1, zeit, kamera, inhalt, art)
-# art: "" normal | "impact" = Negativ-Panel (weiß auf schwarz) | "bleed" = randlos
+# art: "" normal | "impact" = Tusche-Negativ | "flash" = weißer Blitz auf Schwarz | "linie" = reine Linienzeichnung | "bleed" = randlos
 SEITEN = [
     ("Ruhe", "0,0–5,5 s", [
         ((0, 0, 1, .52), "0,0–2,5", "FROSCH, Wasserhöhe",
@@ -37,8 +37,8 @@ SEITEN = [
     ("Angriff", "16,5–22,0 s", [
         ((0, 0, 1, .46), "16,5–18,5", "VOGEL, über dem Drachen",
          "Das aufgerissene Maul stößt von oben auf ihn herab, er hebt die rechte Handfläche.", ""),
-        ((0, .46, 1, .64), "18,5–19,5", "IMPACT (Negativ)",
-         "Zähne treffen die Sechseck-Kuppel, Splitterlinien, weiße Linien auf Schwarz.", "impact"),
+        ((0, .46, 1, .64), "18,5–19,5", "IMPACT 1: Tusche-Negativ",
+         "Zähne treffen die Sechseck-Kuppel: Tusche-Negativ (Bild invertiert), Splitterlinien.", "impact"),
         ((0, .64, .55, 1), "19,5–21,0", "FROSCH, Stiefel",
          "Stiefel rutschen AUF dem Wasser zurück, zwei helle Furchen, Gischt.", ""),
         ((.55, .64, 1, 1), "21,0–22,0", "NAH, Zähne",
@@ -47,8 +47,8 @@ SEITEN = [
     ("Bruch", "22,0–27,5 s", [
         ((0, 0, 1, .3), "22,0–23,5", "SEITE, weit",
          "Risse rasen über die Kuppel, er drückt mit Schrei-Gesicht nach vorn, Drache presst von rechts.", ""),
-        ((0, .3, 1, .44), "23,5–24,0", "IMPACT (Negativ)",
-         "Kuppel platzt in Sechseck-Splitter und weißen Ring.", "impact"),
+        ((0, .3, 1, .44), "23,5–24,0", "IMPACT 2: Blitz",
+         "Kuppel platzt: fast ganz Schwarz, nur ein greller weißer Ring und weiße Sechseck-Splitter.", "flash"),
         ((0, .44, 1, 1), "24,0–27,5", "WEIT, großes Panel",
          "Der GANZE Drache fliegt wie ein geschleudertes Seil nach rechts hinten, schlägt ins Meer. Er klein links AUF dem Wasser, Hand noch vorn.", ""),
     ]),
@@ -63,16 +63,16 @@ SEITEN = [
     ("Himmelsriss", "33,0–38,5 s", [
         ((0, 0, 1, .34), "33,0–34,5", "VERKÜRZUNG, Faust zur Kamera",
          "Riesige Faust füllt das Bild, Drache weicht aus, sichtbare Luftlücke zwischen Faust und Kopf.", ""),
-        ((0, .34, 1, .48), "34,5–35,0", "IMPACT (Negativ)",
-         "Weißer Druckkegel nur aus dieser Faust, schräg nach oben rechts.", "impact"),
+        ((0, .34, 1, .48), "34,5–35,0", "IMPACT 3: Linie",
+         "Druckkegel nur aus dieser Faust, schräg nach oben rechts: reine Linienzeichnung, weißes Papier, keine Töne.", "linie"),
         ((0, .48, 1, 1), "35,0–38,5", "FROSCH vom Meer, ganze Breite",
          "Ein gerader diagonaler Riss durch die GESAMTE Wolkendecke, Licht strömt heraus, der Drache starrt hinauf.", "bleed"),
     ]),
     ("Ankunft", "38,5–44,0 s", [
         ((0, 0, 1, .27), "38,5–40,0", "SEITE, Drehung",
          "Drehtritt: Ferse kracht auf den Drachenkopf, Impact-Sterne, Kopf wird nach unten geschlagen.", ""),
-        ((0, .27, 1, .5), "40,0–41,5", "EXTREM WEIT",
-         "Wassersäule bis in die Wolken, Ringwelle läuft an den Felsinseln vorbei.", ""),
+        ((0, .27, 1, .5), "40,0–41,5", "MEISTER, über die Schulter",
+         "Vorn links auf einer Felsinsel der Meister in 3/4-Rückenansicht (linke Gesichtshälfte: milchig-weißes blindes linkes Auge, Narbe über der Nase, Ziegenbart). Hinten: Wassersäule bis in die Wolken, Held winzig. Einziger Auftritt in der Saga.", ""),
         ((0, .5, .45, .72), "41,5–42,5", "NAH, Landung",
          "Landung auf einem Knie AUF der Wasseroberfläche (Knie trocken, nicht eingesunken), Gischt regnet.", ""),
         ((.45, .5, 1, .72), "(42,5)", "RÜCKEN, er blickt hoch",
@@ -98,10 +98,10 @@ def thumb(nr, titel, zeit, panels):
         y0 = M + 26 + r[1] * ih + (G / 2 if r[1] > 0 else 0)
         x1 = M + r[2] * iw - (G / 2 if r[2] < 1 else 0)
         y1 = M + 26 + r[3] * ih - (G / 2 if r[3] < 1 else 0)
-        bg, fg = ("black", "white") if art == "impact" else ("#f2f2f2" if art == "bleed" else "white", "black")
+        bg, fg = ("black", "white") if art in ("impact", "flash") else ("#f2f2f2" if art == "bleed" else "white", "black")
         d.rectangle([x0, y0, x1, y1], fill=bg, outline="black", width=3)
         d.text((x0 + 8, y0 + 6), f"{i} · {kam}", font=fb, fill=fg)
-        d.text((x0 + 8, y0 + 24), f"{t} s", font=f, fill="#c00" if art != "impact" else "#f88")
+        d.text((x0 + 8, y0 + 24), f"{t} s", font=f, fill="#f88" if art in ("impact", "flash") else "#c00")
         chars = max(12, int((x1 - x0 - 16) / 7.2))
         y = y0 + 44
         for line in textwrap.wrap(inh, chars):
@@ -117,7 +117,7 @@ def markdown():
     for nr, (titel, zeit, panels) in enumerate(SEITEN, 1):
         out.append(f"### Seite {nr} – {titel} ({zeit})")
         for i, (r, t, kam, inh, art) in enumerate(panels, 1):
-            tag = {"impact": " [Negativ-Impact]", "bleed": " [randlos]"}.get(art, "")
+            tag = {"impact": " [Impact: Tusche-Negativ]", "flash": " [Impact: weißer Blitz]", "linie": " [Impact: reine Linie]", "bleed": " [randlos]"}.get(art, "")
             out.append(f"{i}. **{kam}** ({t} s){tag}: {inh}")
         out.append("")
     return "\n".join(out)

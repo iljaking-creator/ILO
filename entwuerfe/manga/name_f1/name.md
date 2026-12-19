@@ -16,13 +16,13 @@
 
 ### Seite 4 – Angriff (16,5–22,0 s)
 1. **VOGEL, über dem Drachen** (16,5–18,5 s): Das aufgerissene Maul stößt von oben auf ihn herab, er hebt die rechte Handfläche.
-2. **IMPACT (Negativ)** (18,5–19,5 s) [Negativ-Impact]: Zähne treffen die Sechseck-Kuppel, Splitterlinien, weiße Linien auf Schwarz.
+2. **IMPACT 1: Tusche-Negativ** (18,5–19,5 s) [Impact: Tusche-Negativ]: Zähne treffen die Sechseck-Kuppel: Tusche-Negativ (Bild invertiert), Splitterlinien.
 3. **FROSCH, Stiefel** (19,5–21,0 s): Stiefel rutschen AUF dem Wasser zurück, zwei helle Furchen, Gischt.
 4. **NAH, Zähne** (21,0–22,0 s): Zusammengebissene Zähne, Schweiß, Kuppellicht im Gesicht.
 
 ### Seite 5 – Bruch (22,0–27,5 s)
 1. **SEITE, weit** (22,0–23,5 s): Risse rasen über die Kuppel, er drückt mit Schrei-Gesicht nach vorn, Drache presst von rechts.
-2. **IMPACT (Negativ)** (23,5–24,0 s) [Negativ-Impact]: Kuppel platzt in Sechseck-Splitter und weißen Ring.
+2. **IMPACT 2: Blitz** (23,5–24,0 s) [Impact: weißer Blitz]: Kuppel platzt: fast ganz Schwarz, nur ein greller weißer Ring und weiße Sechseck-Splitter.
 3. **WEIT, großes Panel** (24,0–27,5 s): Der GANZE Drache fliegt wie ein geschleudertes Seil nach rechts hinten, schlägt ins Meer. Er klein links AUF dem Wasser, Hand noch vorn.
 
 ### Seite 6 – Lauf (27,5–33,0 s)
@@ -32,12 +32,12 @@
 
 ### Seite 7 – Himmelsriss (33,0–38,5 s)
 1. **VERKÜRZUNG, Faust zur Kamera** (33,0–34,5 s): Riesige Faust füllt das Bild, Drache weicht aus, sichtbare Luftlücke zwischen Faust und Kopf.
-2. **IMPACT (Negativ)** (34,5–35,0 s) [Negativ-Impact]: Weißer Druckkegel nur aus dieser Faust, schräg nach oben rechts.
+2. **IMPACT 3: Linie** (34,5–35,0 s) [Impact: reine Linie]: Druckkegel nur aus dieser Faust, schräg nach oben rechts: reine Linienzeichnung, weißes Papier, keine Töne.
 3. **FROSCH vom Meer, ganze Breite** (35,0–38,5 s) [randlos]: Ein gerader diagonaler Riss durch die GESAMTE Wolkendecke, Licht strömt heraus, der Drache starrt hinauf.
 
 ### Seite 8 – Ankunft (38,5–44,0 s)
 1. **SEITE, Drehung** (38,5–40,0 s): Drehtritt: Ferse kracht auf den Drachenkopf, Impact-Sterne, Kopf wird nach unten geschlagen.
-2. **EXTREM WEIT** (40,0–41,5 s): Wassersäule bis in die Wolken, Ringwelle läuft an den Felsinseln vorbei.
+2. **MEISTER, über die Schulter** (40,0–41,5 s): Vorn links auf einer Felsinsel der Meister in 3/4-Rückenansicht (linke Gesichtshälfte: milchig-weißes blindes linkes Auge, Narbe über der Nase, Ziegenbart). Hinten: Wassersäule bis in die Wolken, Held winzig. Einziger Auftritt in der Saga.
 3. **NAH, Landung** (41,5–42,5 s): Landung auf einem Knie AUF der Wasseroberfläche (Knie trocken, nicht eingesunken), Gischt regnet.
 4. **RÜCKEN, er blickt hoch** ((42,5) s): Von hinten: er hebt den Kopf zum Himmel.
 5. **FROSCH, Himmel** (42,5–44,0 s) [randlos]: Im Riss erscheint der riesige weiße geflügelte Himmelsdrache (Vierbeiner, Wolfskopf, liegend wie fliegend), Augen glühen.

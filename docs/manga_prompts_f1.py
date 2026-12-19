@@ -13,10 +13,16 @@ STYLE = (
     "hierarchy. Clean and sharp, no sketch lines, no smudges, no blur, no grey airbrush. Tones: fine gradient screentone, "
     "delicate parallel hatching and cross-hatching, large solid spot blacks for depth, crisp white highlights. "
     "Effects drawn by hand: hairline speed lines, focus lines, splash droplets with inked outlines. "
+    "Every fast movement shows its direction with hand-drawn motion arcs and smear lines. "
     "Match the ink line quality and screentone technique of image 3 exactly (style reference only - do not copy its layout or content). "
     "Every wide panel has three depth layers: foreground element, the action in the midground, background. "
     "Clean white gutters, thin black panel borders. NO speech bubbles, NO text, NO letters, NO numbers, "
     "NO sound-effect lettering, NO watermark, NO colour."
+)
+EFFECTS = (
+    "Fixed effect designs (identical whenever they appear): SHIELD = a translucent dome of clean hexagon cells, cracks always start at the contact point; "
+    "SHOCKWAVE = one thin white ring plus flying hexagon shards; SKY TEAR = one perfectly straight diagonal cut through the whole cloud deck with jagged glowing edges, "
+    "it stays visible afterward; WATER COLUMN = a towering cylinder of water with a mist crown and a ring wave at its base. Effects are huge and fill large parts of the panel."
 )
 CAST = (
     "The young fighter from image 1: pure white spiky hair, small scar on the right cheek, black sleeveless high-collar "
@@ -48,13 +54,13 @@ EN = [
     ],
     [  # Seite 4 – Angriff
         "High angle from above and behind the dragon's head: its open jaws plunge down toward the tiny fighter, who raises his RIGHT palm.",
-        "Inverted impact panel, white lines on solid black: the teeth strike a translucent dome of hexagon cells, shatter lines radiating.",
+        "IMPACT TYPE 1 - ink negative: the whole panel tonally inverted like a photo negative (black sky, white ink lines): the teeth strike the hexagon dome at one contact point, shatter lines radiating from it.",
         "Worm's-eye view at water level: his boots slide backward ON TOP of the water, leaving two bright furrows of spray.",
         "Close-up: clenched teeth, a drop of sweat, the glow of the dome lighting his face.",
     ],
     [  # Seite 5 – Bruch
         "Wide side view: cracks race across the hexagon dome, the fighter on the left drives his RIGHT palm forward with a fierce shout face, the dragon presses its jaws against the dome from the right.",
-        "Inverted impact panel, white on black: the dome bursts outward into flying hexagon shards and a white ring shockwave, radial focus lines.",
+        "IMPACT TYPE 2 - white flash on black: the panel almost completely solid black, only a blinding white ring shockwave and white hexagon shards bursting outward, radial white focus lines.",
         "Large wide panel: the WHOLE dragon, head to tail tip, is hurled back to the upper right through the air like a thrown rope, eyes wide in shock, about to crash into the sea with a gigantic splash; the fighter small on the lower left, standing ON TOP of the water, palm still forward, hexagon shards falling.",
     ],
     [  # Seite 6 – Lauf
@@ -64,12 +70,12 @@ EN = [
     ],
     [  # Seite 7 – Himmelsriss
         "Extreme foreshortening: his right fist rushes toward the camera and fills half the panel, the dragon dodges its head aside, a clearly visible gap of air between fist and head.",
-        "Inverted impact panel, white on black: a white cone of pressure blasting from that fist diagonally to the upper right.",
+        "IMPACT TYPE 3 - pure line art: white paper, no tones at all, only bold black contour lines: the fist at the tip of a cone of pressure blasting diagonally to the upper right, dense straight speed lines.",
         "Borderless panel, low camera from the sea, full width: one straight diagonal tear cuts through the ENTIRE cloud deck from lower left to upper right, light pouring out of it, the dragon staring up in shock.",
     ],
     [  # Seite 8 – Ankunft
         "Side view: a spinning heel kick slams down onto the dragon's head, impact stars, the head driven downward.",
-        "Extreme wide shot: a water column rising up to the clouds, a ring wave racing past the rock islands.",
+        "Over-the-shoulder shot: in the left foreground, standing on a dark rock island, THE MASTER seen in three-quarter rear view - an old martial-arts master in a long dark robe, hands clasped behind his back, grey hair tied back; the left side of his face visible: a blind milky-white LEFT eye, a scar running across the bridge of his nose, a short goatee; calm, watching. Far behind him: a colossal water column rising up to the clouds, a ring wave racing past the rock islands, the fighter tiny on the sea.",
         "Close shot: he lands on one knee ON TOP of the water surface - the knee rests dry on the surface, not sunk in - spray raining down around him.",
         "From behind: he lifts his head toward the sky.",
         "Borderless panel, low camera up at the sky: inside the tear appears the colossal white winged sky dragon - a four-legged beast with a wolf-like head, body horizontal as if flying, wings spread - its eyes glowing.",
@@ -87,7 +93,7 @@ def build():
     out = {}
     for n, ((titel, zeit, panels), en) in enumerate(zip(SEITEN, EN), 1):
         assert len(panels) == len(en), f"Seite {n}: {len(panels)} Panels, {len(en)} Texte"
-        parts = [STYLE, CAST, f"PAGE LAYOUT: exactly {len(panels)} panels, read row by row from top to bottom, left before right."]
+        parts = [STYLE, EFFECTS, CAST, f"PAGE LAYOUT: exactly {len(panels)} panels, read row by row from top to bottom, left before right."]
         for i, (p, txt) in enumerate(zip(panels, en), 1):
             parts.append(f"PANEL {i} ({pos(p[0])}): {txt}")
         out[f"seite{n}"] = {"titel": titel, "zeit": zeit, "prompt": " ".join(parts)}

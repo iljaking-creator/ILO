@@ -27,48 +27,48 @@ Aus dem Test mit GPT Image 2.6 (Seite 1 und 4) und den Referenz-TikToks:
 Die Layouts liegen in `entwuerfe/manga/name_f1/`; erzeugt werden sie mit `python3 docs/manga_name_f1.py <ordner>`.
 
 ### Seite 1 – Ruhe (0,0–5,5 s)
-1. **FROSCH, Wasserhöhe** (0,0–2,5 s) [randlos]: Er geht AUF spiegelglattem Meer auf uns zu. Perfektes Spiegelbild, Lichtspalt hinter dem Kopf, Felsinseln.
-2. **DETAIL, Stiefel** (2,5–3,5 s): Die Stiefelsohle setzt auf, ein dünner Ring läuft aus. Das Wasser bleibt glatt wie Glas.
+1. **FROSCH, Wasserhöhe** (0,0–2,5 s) [randlos]: Er geht AUF spiegelglattem Meer auf uns zu, perfektes Spiegelbild, Lichtspalt hinter dem Kopf, Felsinseln.
+2. **DETAIL, Stiefel** (2,5–3,5 s): Stiefelsohle setzt auf, ein dünner Ring läuft aus. Wasser bleibt glatt wie Glas.
 3. **INSERT, Augen** (3,5–4,0 s): Ruhige Augen, Wind in den weißen Haaren. Kein Grinsen.
-4. **VOGEL, extrem hoch** (4,0–5,5 s): Eine winzige Figur auf endlosem Meer. Der Ring wächst, dazu Felsinseln und Schatten der Sturmwolken.
+4. **VOGEL, extrem hoch** (4,0–5,5 s): Winzige Figur auf endlosem Meer, der Ring wächst, Felsinseln, Sturmwolken-Schatten.
 
 ### Seite 2 – Tiefe (5,5–11,0 s)
-1. **UNTERWASSER, Blick nach oben** (5,5–7,5 s): Helle Wasserdecke, seine kleine Silhouette darauf. Der Ring zittert die Lichtstrahlen hinab.
-2. **EXTREM WEIT, Meeresgrund** (7,5–9,0 s): In der Schwärze liegt der riesige zusammengerollte Drache, nur in Umrissen. Das zeigt seine Größe.
-3. **EXTREM NAH, Auge** (9,0–11,0 s): Das Drachenauge REISST auf. Die Schlitzpupille zieht sich zusammen, Sand springt, Fokuslinien.
+1. **UNTERWASSER, Blick nach oben** (5,5–7,5 s): Helle Wasserdecke, seine kleine Silhouette darauf, der Ring zittert die Lichtstrahlen hinab.
+2. **EXTREM WEIT, Meeresgrund** (7,5–9,0 s): In der Schwärze: der riesige zusammengerollte Drache, nur Umrisse – zeigt die Größe.
+3. **EXTREM NAH, Auge** (9,0–11,0 s): Das Drachenauge REISST auf, Schlitzpupille zieht sich zusammen, Sand springt, Fokuslinien.
 
 ### Seite 3 – Ausbruch (11,0–16,5 s)
-1. **FROSCH, frontal** (11,0–12,5 s): Hinter ihm wölbt sich das Meer zu einer riesigen Kuppel. Er geht ruhig weiter.
-2. **NAH, Seitenblick** (12,5–13,5 s): Halbes Gesicht, das Auge rutscht zur Seite, kleines Grinsen im Mundwinkel.
-3. **WEIT, Splash-Panel** (13,5–16,5 s) [randlos]: Der GANZE Drache bricht heraus, vom Kopf bis zum Schwanz. Eine Wasserexplosion füllt alles, er steht winzig AUF dem Wasser davor.
+1. **FROSCH, frontal** (11,0–12,5 s): Hinter ihm wölbt sich das Meer zur riesigen Kuppel, er geht ruhig weiter.
+2. **NAH, Seitenblick** (12,5–13,5 s): Halbes Gesicht, Auge rutscht zur Seite, kleines Grinsen im Mundwinkel.
+3. **WEIT, Splash-Panel** (13,5–16,5 s) [randlos]: Der GANZE Drache bricht heraus (Kopf bis Schwanz), Wasserexplosion füllt alles, er winzig AUF dem Wasser davor.
 
 ### Seite 4 – Angriff (16,5–22,0 s)
-1. **VOGEL, über dem Drachen** (16,5–18,5 s): Das aufgerissene Maul stößt von oben auf ihn herab. Er hebt die rechte Handfläche.
-2. **IMPACT (Negativ)** (18,5–19,5 s): Die Zähne treffen die Sechseck-Kuppel. Splitterlinien, weiße Linien auf Schwarz.
-3. **FROSCH, Stiefel** (19,5–21,0 s): Die Stiefel rutschen AUF dem Wasser zurück, zwei helle Furchen, Gischt.
+1. **VOGEL, über dem Drachen** (16,5–18,5 s): Das aufgerissene Maul stößt von oben auf ihn herab, er hebt die rechte Handfläche.
+2. **IMPACT 1: Tusche-Negativ** (18,5–19,5 s) [Impact: Tusche-Negativ]: Zähne treffen die Sechseck-Kuppel: Tusche-Negativ (Bild invertiert), Splitterlinien.
+3. **FROSCH, Stiefel** (19,5–21,0 s): Stiefel rutschen AUF dem Wasser zurück, zwei helle Furchen, Gischt.
 4. **NAH, Zähne** (21,0–22,0 s): Zusammengebissene Zähne, Schweiß, Kuppellicht im Gesicht.
 
 ### Seite 5 – Bruch (22,0–27,5 s)
-1. **SEITE, weit** (22,0–23,5 s): Risse rasen über die Kuppel. Er drückt mit Schrei-Gesicht nach vorn, der Drache presst von rechts.
-2. **IMPACT (Negativ)** (23,5–24,0 s): Die Kuppel platzt in Sechseck-Splitter und einen weißen Ring.
-3. **WEIT, großes Panel** (24,0–27,5 s): Der GANZE Drache fliegt wie ein geschleudertes Seil nach rechts hinten und schlägt ins Meer. Er steht klein links AUF dem Wasser, die Hand noch vorn.
+1. **SEITE, weit** (22,0–23,5 s): Risse rasen über die Kuppel, er drückt mit Schrei-Gesicht nach vorn, Drache presst von rechts.
+2. **IMPACT 2: Blitz** (23,5–24,0 s) [Impact: weißer Blitz]: Kuppel platzt: fast ganz Schwarz, nur ein greller weißer Ring und weiße Sechseck-Splitter.
+3. **WEIT, großes Panel** (24,0–27,5 s): Der GANZE Drache fliegt wie ein geschleudertes Seil nach rechts hinten, schlägt ins Meer. Er klein links AUF dem Wasser, Hand noch vorn.
 
 ### Seite 6 – Lauf (27,5–33,0 s)
 1. **KÖRPERKAMERA, hinter der Schulter** (27,5–29,0 s): Sprint übers Wasser, jeder Schritt ein Ring, Speedlines, Absprung auf die Windung.
 2. **DIAGONAL, hochkant** (29,0–31,0 s): Er rennt den gekrümmten Hals hinauf, Schuppen splittern, der Kopf dreht sich nach ihm.
-3. **FROSCH, Silhouette** (31,0–33,0 s): Sprung über den Kopf, die rechte Faust holt aus. Schwarze Silhouette vor dem Sturmhimmel.
+3. **FROSCH, Silhouette** (31,0–33,0 s): Sprung über den Kopf, rechte Faust holt aus, schwarze Silhouette vor dem Sturmhimmel.
 
 ### Seite 7 – Himmelsriss (33,0–38,5 s)
-1. **VERKÜRZUNG, Faust zur Kamera** (33,0–34,5 s): Eine riesige Faust füllt das Bild. Der Drache weicht aus, zwischen Faust und Kopf ist eine Luftlücke sichtbar.
-2. **IMPACT (Negativ)** (34,5–35,0 s): Ein weißer Druckkegel nur aus dieser Faust, schräg nach oben rechts.
-3. **FROSCH vom Meer, ganze Breite** (35,0–38,5 s) [randlos]: Ein gerader diagonaler Riss durch die GESAMTE Wolkendecke. Licht strömt heraus, der Drache starrt hinauf.
+1. **VERKÜRZUNG, Faust zur Kamera** (33,0–34,5 s): Riesige Faust füllt das Bild, Drache weicht aus, sichtbare Luftlücke zwischen Faust und Kopf.
+2. **IMPACT 3: Linie** (34,5–35,0 s) [Impact: reine Linie]: Druckkegel nur aus dieser Faust, schräg nach oben rechts: reine Linienzeichnung, weißes Papier, keine Töne.
+3. **FROSCH vom Meer, ganze Breite** (35,0–38,5 s) [randlos]: Ein gerader diagonaler Riss durch die GESAMTE Wolkendecke, Licht strömt heraus, der Drache starrt hinauf.
 
 ### Seite 8 – Ankunft (38,5–44,0 s)
-1. **SEITE, Drehung** (38,5–40,0 s): Drehtritt: Die Ferse kracht auf den Drachenkopf, Impact-Sterne, der Kopf wird nach unten geschlagen.
-2. **EXTREM WEIT** (40,0–41,5 s): Eine Wassersäule bis in die Wolken, die Ringwelle läuft an den Felsinseln vorbei.
-3. **NAH, Landung** (41,5–42,5 s): Landung auf einem Knie AUF der Wasseroberfläche. Das Knie bleibt trocken und sinkt nicht ein, Gischt regnet.
-4. **RÜCKEN, er blickt hoch** (42,5 s): Von hinten: Er hebt den Kopf zum Himmel.
-5. **FROSCH, Himmel** (42,5–44,0 s) [randlos]: Im Riss erscheint der riesige weiße geflügelte Himmelsdrache (Vierbeiner, Wolfskopf, liegend wie im Flug), die Augen glühen.
+1. **SEITE, Drehung** (38,5–40,0 s): Drehtritt: Ferse kracht auf den Drachenkopf, Impact-Sterne, Kopf wird nach unten geschlagen.
+2. **MEISTER, über die Schulter** (40,0–41,5 s): Vorn links auf einer Felsinsel der Meister in 3/4-Rückenansicht (linke Gesichtshälfte: milchig-weißes blindes linkes Auge, Narbe über der Nase, Ziegenbart). Hinten: Wassersäule bis in die Wolken, Held winzig. Einziger Auftritt in der Saga.
+3. **NAH, Landung** (41,5–42,5 s): Landung auf einem Knie AUF der Wasseroberfläche (Knie trocken, nicht eingesunken), Gischt regnet.
+4. **RÜCKEN, er blickt hoch** ((42,5) s): Von hinten: er hebt den Kopf zum Himmel.
+5. **FROSCH, Himmel** (42,5–44,0 s) [randlos]: Im Riss erscheint der riesige weiße geflügelte Himmelsdrache (Vierbeiner, Wolfskopf, liegend wie fliegend), Augen glühen.
 
 ## 5. Stil-Block V2 (feine Linien, GPT-Image-Qualität)
 ```
@@ -134,11 +134,13 @@ Reihenfolge, damit keine Credits verschwendet werden: A → prüfen → B → pr
 | Text oder Zahlen im Bild | „NO text, NO letters, NO numbers“ |
 | Blickrichtung erzwingt falsche Posen | Die Regel gilt nur für seitliche Panels mit beiden Figuren. |
 | Kopf ohne Körper beim Drachen | „head and whole body always connected“ |
+| Meister: falsches Auge blind, oder er schaut frontal statt von hinten | „three-quarter rear view“, „blind milky-white LEFT eye“; die Kamera steht links hinter ihm, sodass genau die linke Gesichtshälfte zu sehen ist |
+| Impact-Panels sehen alle gleich aus | drei feste Typen mit eigener Beschreibung (Negativ, Blitz, Linie) |
 
 Fertige Prompts: `entwuerfe/manga/name_f1/prompts_v2.json`, erzeugt mit `python3 docs/manga_prompts_f1.py <datei>`.
 
 ## 11. Entscheidungen (vom Nutzer an mich übergeben, 19.12.2026)
-1. **Der Meister bleibt in Folge 2** („Der Schwarm“), wie im Masterplan V3 vorgesehen. Er erscheint in der ganzen Saga nur einmal, deshalb wird sein Auftritt nicht in Clip 1 verbraucht.
+1. **Der Meister erscheint in Clip 1** (Nutzerentscheidung 19.12.2026): auf Seite 8, Panel 2, über die Schulter, vorn auf einer Felsinsel in 3/4-Rückenansicht. Die linke Gesichtshälfte zeigt das milchig-weiße blinde linke Auge, die Narbe über der Nase und den Ziegenbart. Hinten steht die Wassersäule, der Held ist winzig. Das ist sein **einziger** Auftritt in der Saga, in Folge 2 kommt er nicht mehr vor. Er braucht kein eigenes Sheet, weil er nur in einem Panel vorkommt (spart Credits).
 2. **Testseite ist Seite 5 statt Seite 1.** Seite 1 hat der Test schon bewiesen. Seite 5 ist die schwerste (Held, ganzer Drache, Kuppel, Impact, Blickrichtung). Klappt sie, klappen auch die anderen.
 3. **Stil-Referenz:** Die GPT-Testseite 1 (Job 96229980) wird bei jeder Seite als Bild 3 mitgegeben, damit Linien und Raster auf allen 8 Seiten gleich aussehen. Bild 1 ist das Held-Sheet, Bild 2 das Seedrachen-Sheet.
 4. **Keine lokalen Probeseiten aus alten Keyframes:** Für 18 der 28 Panels gibt es keine passenden alten Bilder (Meeresgrund, Vogelperspektive, Faust-Verkürzung …). Die Vorschau würde täuschen. Der Rohentwurf ist die bessere Vorschau.
@@ -150,5 +152,30 @@ Fertige Prompts: `entwuerfe/manga/name_f1/prompts_v2.json`, erzeugt mit `python3
 - **Panel = Einstellung:** Jedes Panel wird in der Animation zu einer bildfüllenden Einstellung. Die Hauptaktion liegt deshalb in der Panelmitte (sichere Zone für 9:16).
 - **Übergang Seite zu Seite:** Das letzte Panel einer Seite ist das erste Bild des nächsten Renders, so entstehen keine Brüche.
 
-## 13. Startfreigabe
+## 13. Szenen auf Referenz-Niveau – und darüber (für Manga und Animation)
+Die TikTok-Referenzen sind das Ziel; diese Punkte sollen sie übertreffen:
+1. **Halten, dann explodieren:** Vor jedem Treffer gibt es einen kurzen Stillstand von 2 bis 4 Bildern (Hit-Stop). Dann folgt die Explosion in 2 bis 3 Bildern. Im Manga ist das jeweils das ruhige Panel vor dem Impact.
+2. **Drei Arten von Treffer-Bildern**, jede mit festem Platz:
+   - Treffer 1 (Zähne auf Kuppel, 18,5 s): **Tusche-Negativ**
+   - Treffer 2 (Kuppel platzt, 23,5 s): **weißer Blitz auf Schwarz**
+   - Treffer 3 (Druckkegel, 34,5 s): **reine Linienzeichnung**
+   - Höhepunkt (Fersentritt, 38,5 s): alle drei nacheinander in der Animation
+3. **Effekt-Katalog mit festem Design** (steht in jedem Prompt):
+   - Kuppel aus Sechsecken, Risse starten am Kontaktpunkt
+   - Schockwelle als ein weißer Ring mit Splittern
+   - Himmelsriss als gerade Diagonale, die sichtbar bleibt
+   - Wassersäule mit Nebelkrone und Ringwelle
+4. **Riesige Effekte**, die das halbe Bild füllen, statt kleiner Funken.
+5. **Bewegungsbögen und Wischlinien im Manga** zeigen die Richtung jeder schnellen Bewegung. Die Animation folgt diesen Linien, statt zu raten.
+6. **Kamera folgt der Bewegung** (Körperkamera, Mitschwenk), mit Bewegung über den Schnitt: Der Schlag beginnt in Einstellung A und trifft in Einstellung B.
+7. **Ständige Steigerung:** Jeder Treffer ist größer als der vorige: Kuppel-Treffer → Kuppel-Explosion → Himmelsriss → Wassersäule → Himmelsdrache.
+8. **Lange Takes statt Schnipsel:** ein Render pro Seite von etwa 5,5 s mit mehreren Einstellungen, statt 13 kurzer Clips wie in V4. Keine sichtbaren „Standbild erwacht“-Starts mehr.
+9. **Wo wir die Referenzen schlagen:**
+   - natives 9:16 in 1080p statt 16:9 in 1024×576
+   - Figuren bleiben dank Sheets gleich, statt sich zu verwandeln
+   - logische Geschichte statt zufälliger Treffer
+   - jedes Bild vorher als Manga-Panel geplant
+   - eine durchgehende Linienqualität
+
+## 14. Startfreigabe
 Die Vorbereitung ist abgeschlossen. Der Start geschieht nur mit einem klaren Ja und Betrag, zuerst **Schritt A: 2 Sheets für 4 Credits**.
