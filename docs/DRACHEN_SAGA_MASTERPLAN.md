@@ -340,3 +340,94 @@ Vorschlag zur Umsetzung (★ Empfehlung):
   dazu eine grau-schwarze Aura wie Sturmwasser.
 - So sind beide Drachen im Zorn klar unterscheidbar (Gold gegen Dunkelgrau) und
   nicht mit der schwarz-weißen Tusche-Aura des Schülers zu verwechseln (die hat türkise Blitze).
+
+## 17. Recherche: Welche Modelle nutzen AI-Anime-Macher? (Stand 19.12.2026)
+
+Es gibt keine echten Nutzungszahlen, nur Vergleichstests (viele von Anbietern selbst).
+Die Tests sind sich aber in diesen Punkten einig:
+
+| Modell | Stärke | Schwäche | Einsatz bei uns |
+| --- | --- | --- | --- |
+| **Seedance (2.x)** | Stärkster Aufprall, übertriebene Anime-Posen, Kampf-Choreografie, Ton gleich dabei. Im gleichen 11-Shot-Kampftest bester Wert. | Teurer, hält sich etwas weniger genau an den Prompt. | Wow-Momente ★ (Drache bricht hervor, Schild, Himmelsspalt, Wassersäule). |
+| **Kling (3.x / 4.x)** | Folgt dem Prompt sehr genau, saubere Bewegung, beste Preis-Leistung, kann mehrere Einstellungen. | Kämpfe wirken weniger wuchtig als gefordert. | Ruhige und Übergangs-Einstellungen, Kamerafahrten, Nahaufnahmen. |
+| **Wan (2.7 / 3.0)** | Hält flachen Anime-Zeichenstil gut, Open Source. | Schwächste Kampfszenen im Test. | Nicht nötig. |
+
+**Ergebnis:** Deine Vermutung stimmt fast. Kling ist das sichere, günstige Arbeitstier.
+Seedance gewinnt bei harten Kampf- und Effekt-Momenten. Unser Plan (★ = Seedance, Rest = Kling)
+passt genau dazu.
+
+## 18. One-Hitter-Prompts: Erste 20 Sekunden (Einstellungen 1–6)
+
+**Aufbau jedes Prompts (immer gleiche Reihenfolge):**
+STIL → KAMERA → FIGUR → AKTION mit Zeitmarken → UMGEBUNG/LICHT → EFFEKTE → (TON) → VERBOTE.
+Jede Einstellung = **ein Startbild** (aus den Charakterblättern) + **ein Video-Prompt**.
+Das Startbild legt Aussehen und Bildaufbau fest, der Video-Prompt beschreibt nur die Bewegung.
+
+**Stil-Block (wörtlich in jedem Startbild-Prompt):**
+`2D Japanese anime feature film frame, clean confident line art, cel shading with soft rendered highlights, painterly detailed background, warm golden-hour backlight, turquoise ocean, green rocky islets, vertical 9:16, no text, no watermark`
+
+**Verbote (wörtlich am Ende jedes Video-Prompts):**
+`Keep the exact character design from the start frame. No morphing, no extra limbs, no extra characters, no text, no subtitles, no camera cuts, no realistic 3D look.`
+
+---
+
+### Einstellung 1 – Totale, zwei Figuren auf der Felsinsel (4 s, Kling 4.5, 1080p)
+
+**Startbild** (Referenzen: Schüler-Blatt, Meister-Blatt):
+`[Stil-Block]. Extreme wide aerial view high above an endless calm turquoise ocean at golden hour, the sun low near the horizon behind thin glowing clouds. In the lower third a small steep green rocky islet rises from the sea. On its flat top stand two tiny figures seen from behind: a tall broad man with a long silver-grey mane in a dark green haori with grey fur collar, and beside him a lean young man with wild upward white hair in a black sleeveless top, white sash and dark wide pants. Several more small green rock pillars scattered across the sea toward the horizon. Calm, majestic, vast scale.`
+
+**Video:**
+`Slow cinematic drone push-in and gentle descent toward the small rocky islet over 4 seconds. The two tiny figures stand still; only their hair and clothes flutter softly in the sea wind. Gentle waves roll and sparkle in the golden backlight, thin clouds drift slowly. Smooth, steady camera, no shake. [Verbote]`
+
+### Einstellung 2 – Einzige Meister-Szene (4 s, Kling 4.5, 1080p)
+
+**Startbild** (Referenzen: Meister-Blatt, Schüler-Blatt):
+`[Stil-Block]. Over-the-shoulder shot from directly behind the master on the rock edge: his broad back and shoulders fill the left foreground, arms crossed, long silver-grey mane loosely tied at the nape, dark green haori with thick grey fur collar, a faint calm golden-white aura glowing along his outline. His face is not visible. In the midground, a few metres below at the waterline, the lean young student with wild upward white hair, black sleeveless top, white sash and white hand wraps is stepping from the rock onto the flat turquoise water. Golden-hour sun behind the student, long light streaks on the sea.`
+
+**Video:**
+`Very slow dolly-in over the master's shoulder for 4 seconds. The master does not move; only his hair, fur collar and haori sway slightly in the wind, and tiny golden-white light particles drift upward from his outline. In the midground the student places his foot on the water surface and steps fully onto it, standing on the water; a clean circular ripple spreads out from his foot. Shallow depth of field: master slightly soft, student sharp. [Verbote]`
+
+### Einstellung 3 – Bandagen festziehen, Kampfstellung auf dem Wasser (4 s, Kling 4.5, 1080p)
+
+**Startbild** (Referenz: Schüler-Blatt):
+`[Stil-Block]. Low angle from just above the water surface, medium-full shot of the lean young martial artist standing on calm turquoise water: wild upward white hair with pale-blond sheen, thin scar through one eyebrow, bright turquoise eyes, black choker, black sleeveless high-collar top, white sash with hanging ends, dark wide pants wrapped at the ankles. He holds the loose end of the white wrap on his right hand with his left hand, about to pull it tight. Golden sun behind him creates a bright rim light on his hair and shoulders. Green rock islets far behind.`
+
+**Video:**
+`0–1.5 s: he pulls the end of the hand wrap tight with one firm tug and tucks it in. 1.5–4 s: he slides smoothly into a low wide martial-arts stance, one fist forward, one fist at the hip, eyes focused ahead. Each foot movement sends sharp circular ripples across the water surface. Thin turquoise wind streaks swirl faintly around his ankles. Camera holds a slow orbit of a few degrees to the right. Hair and sash ends move in the wind. [Verbote]`
+
+### Einstellung 4 – Riesiger Schatten unter Wasser (3 s, Kling 4.5, 1080p)
+
+**Startbild** (Referenz: Seedrache-Blatt):
+`[Stil-Block]. Underwater view looking straight up at the bright golden water surface from deep below. On the surface, small and dark against the light, the silhouette of a person's two feet standing on the water with ripple rings around them. God rays slant down through clear turquoise water. Deep below in the lower half of the frame, a colossal dark serpentine shadow is coiling upward from the black-blue abyss, two faint glowing blue eyes and thin violet glowing filaments along its fins just visible. Tiny bubbles. Ominous scale contrast.`
+
+**Video:**
+`The colossal serpentine shadow rises fast straight up toward the tiny feet on the surface, growing larger every frame, its glowing blue eyes brightening and violet fin filaments flickering. Bubbles stream upward past the camera. Light rays shimmer. Static camera with a slight upward tilt. The feet on the surface stay still. [Verbote]`
+
+### Einstellung 5 ★ – Seedrache bricht hinter ihm hervor (4 s, Seedance 2.6, 720p, mit Ton)
+
+**Startbild** (Referenzen: Schüler-Blatt, Seedrache-Blatt; Pinterest Board 20 Nr. 9/12/3 als Vorbild):
+`[Stil-Block]. Low angle from water level. The student stands small in the lower centre on the water in his martial-arts stance, seen from a three-quarter back view, facing away from the camera toward the horizon. Directly behind him the sea surface swells into a huge dark dome of water, white foam streaking off its top, faint blue glow under the surface. Golden-hour sky with dramatic clouds. Tension just before the burst.`
+
+**Video (Seedance, Start-Bild + Referenzen Seedrache und Schüler):**
+`Shot 1, continuous, 4 seconds. 0–1 s: the swelling dome of water behind the student darkens and rises. 1–2.5 s: the colossal sea dragon explodes out of the ocean behind him, deep teal-blue armored serpent body, ivory horn crest, translucent fin-wings snapping open with glowing violet edges, glowing blue eyes, jaws wide open; massive white spray and sheets of water fly up and outward. 2.5–4 s: the dragon towers high above the tiny student and its open jaws start to arc down toward him; falling water rains around him; he has not turned yet. Camera: low angle, strong shake on the burst, fast tilt up to follow the dragon's head, then holds. Anime impact frames, speed lines, crisp cel-shaded water. Audio: deep ocean rumble, huge water explosion, a monstrous echoing dragon roar, falling rain of water; no music, no voices. [Verbote]`
+
+### Einstellung 6 – Augen zucken zur Seite (2 s im Schnitt; erzeugt als 3 s, Kling 4.5, 1080p)
+
+**Startbild** (Referenz: Schüler-Blatt, Porträt rechts):
+`[Stil-Block]. Extreme close-up of the student's face in profile-three-quarter, from the nose bridge to the brow: bright turquoise eye with sharp highlight, thin scar through the eyebrow, white hair strands blowing across. Calm focus. Warm golden rim light, cold blue light and flying water droplets from the side.`
+
+**Video:**
+`His eyes flick sharply sideways toward the side of the frame, pupils narrowing; in the turquoise iris a small reflection of the dragon's open jaws appears. Hair strands whip in a sudden gust, water droplets fly past in the foreground. Camera: a tiny fast push-in at the moment of the eye flick. [Verbote]`
+
+---
+
+**Kosten dieser 6 Einstellungen:**
+| Posten | Credits |
+| --- | --- |
+| 6 Startbilder × 2 Varianten (1,5K, je 1 Credit) | 12 |
+| 480p-Entwürfe Kling (Einstellungen 1, 2, 3, 4, 6 = 17 s × 1) | ~17 |
+| Final Kling 1080p (17 s × 2,5) | ~43 |
+| Seedance 720p, Einstellung 5 (4 s × 7) | 28 |
+| Musik (eigene, 20 s) | ~3–9 |
+| Schnitt (ffmpeg in der Sandbox) | 0 |
+| **Summe** | **~103–109** |
