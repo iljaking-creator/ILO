@@ -283,3 +283,31 @@ Seedrache Zorn (2) · Himmelsdrache Zorn (2) · 3 Look-Frames je Folge × 2 (18)
 1. ★ Phase 0 (kostenlose Schnitt-Demo) + Phase 1 (Flash-Test, ~17)
 2. Direkt Phase 2 (Vorproduktion, ~40)
 3. Nur Phase 0 (0 Credits)
+
+---
+
+## 16. Profi-Optimierungen (höchste Qualität ohne Verschwendung)
+
+| # | Optimierung | Wirkung | Kosten |
+| --- | --- | --- | --- |
+| 1 | **Flash-Probe vor jedem Hero-Shot:** Hero-Prompt erst mit Flash testen (4 s = 6), erst wenn Bewegung/Komposition stimmt, Hero rendern | spart teure Fehlversuche (28–35 pro Fehlschuss) | +6 pro Hero, spart im Schnitt mehr |
+| 2 | **Start- + Endbild** bei Schlüsselbewegungen (Augenzucken, Landung, Faust) | Bewegung garantiert, kein Zufall | +1 Bild |
+| 3 | **Mehrfachverwertung:** Hook + Rückblick aus vorhandenem Material, 2–6 Schnitte pro Generierung | mehr Schnitte, gleiche Credits | 0 |
+| 4 | **Loop-Ende:** letztes Bild führt optisch zum ersten (Auge ↔ Auge) | TikTok-Wiederholungen ↑ | 0 |
+| 5 | **TikTok-Safe-Zone:** Action im mittleren Bilddrittel, unten 20 % und rechts 15 % frei (App-Buttons) | nichts Wichtiges verdeckt | 0 |
+| 6 | **Erstes Bild = Thumbnail:** Hook-Bild so gestaltet, dass es als Vorschaubild zieht | mehr Klicks | 0 |
+| 7 | **Automatische Qualitätsmessung** jedes Schnitts (Schnittlänge, Bewegung, schnelle Frames) gegen die Ziel-Tabelle | objektiv besser als Referenz | 0 |
+| 8 | **Physik-/Logik-Prüfung** jedes Startbilds vor dem Video | keine Fehler wie Füße im Wasser | 0 |
+| 9 | **Prompt-Bibliothek:** Stil-Block, Physik-Block, Verbote, Multi-Shot-Vorlage fest | jede neue Folge ~250 statt ~400 | 0 |
+| 10 | **Optionaler Upscale** nur des fertigen Schnitts auf 1080p (Preis vorher prüfen, nur mit Ja) | schärfer, ohne alles in 1080p zu rendern | später |
+
+**Ehrliche Einordnung:** „100.000-fach besser“ lässt sich nicht messen. Messbar übertreffen wir die Referenzen in jeder
+Kennzahl der Ziel-Tabelle (Abschnitt 0). Das wird bei jedem Schnitt nachgemessen und dir gezeigt.
+
+## 17. Was ich noch von dir brauche
+
+1. **D1** Merkmal des Meisters (goldenes Stirnmal ★ / blindes Auge / lange Augenbrauen).
+2. **D2** Budget-Stufe (Mix ★ ~825 / Spar ~500 / Premium ~1.700).
+3. **D3** Start + **Ja zu Phase 1** (Flash-Test ~17 Credits).
+4. **Ja zu Soundeffekt-Downloads** aus der Epidemic-Bibliothek (verbraucht Higgsfield-Kontingent, keine Credits laut Anzeige; Menge wird vorher genannt).
+5. Danach: **Ja zu Phase 2** (Vorproduktion ~40 Credits).
