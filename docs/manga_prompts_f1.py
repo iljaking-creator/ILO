@@ -75,7 +75,7 @@ EN = [
     ],
     [  # Seite 8 – Ankunft
         "Side view: a spinning heel kick slams down onto the dragon's head, impact stars, the head driven downward.",
-        "Over-the-shoulder shot: in the left foreground, standing on a dark rock island, THE MASTER seen in three-quarter rear view - an old martial-arts master in a long dark robe, hands clasped behind his back, grey hair tied back; the left side of his face visible: a blind milky-white LEFT eye, a scar running across the bridge of his nose, a short goatee; calm, watching. Far behind him: a colossal water column rising up to the clouds, a ring wave racing past the rock islands, the fighter tiny on the sea.",
+        "Over-the-shoulder shot: in the left foreground, standing on a dark rock island, THE MASTER seen in three-quarter rear view - an old martial-arts master in an open dark jacket over a robe, hands clasped behind his back, long white hair tied in a braid; the left side of his face visible: a blind milky-white LEFT eye, a scar running across the bridge of his nose, a short goatee; calm, watching. Far behind him: a colossal water column rising up to the clouds, a ring wave racing past the rock islands, the fighter tiny on the sea.",
         "Close shot: he lands on one knee ON TOP of the water surface - the knee rests dry on the surface, not sunk in - spray raining down around him.",
         "From behind: he lifts his head toward the sky.",
         "Borderless panel, low camera up at the sky: inside the tear appears the colossal white winged sky dragon - a four-legged beast with a wolf-like head, body horizontal as if flying, wings spread - its eyes glowing.",
