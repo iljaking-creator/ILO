@@ -277,3 +277,42 @@ Schnitt-Ziel ~35 s: kalter Einstieg mit 0,8 s „Himmel spaltet sich“ aus Clip
 - [ ] Keine Figur winzig in einer Aktions-Einstellung
 - [ ] Nur ein Lichtereignis pro Einstellung, keine Zeitsprünge beim Himmel
 - [ ] Kosten nachgerechnet, Freigabe vorhanden
+
+## 14. Nachtrag Fehleranalyse + „echter Manga, handgezeichnet, dann animiert“
+
+**E12 (bestätigt, Bild für Bild):** Nach der Kuppel-Explosion (Clip 2, 6,5–8 s) fliegt **nur der Drachenkopf** durch den Himmel, der Körper fehlt → wirkt wie abgerissen.
+**Fix:** Der ganze Drache (Kopf + kompletter Schlangenkörper sichtbar, Schwanz noch im Wasser) wird nach hinten geschleudert und kracht rücklings ins Meer. Als Endbild festgelegt, damit das Modell nichts weglassen kann.
+
+**Warum es noch nach KI aussieht und was dagegen hilft:**
+
+| KI-Merkmal | Handgezeichnet / Manga → Anime |
+| --- | --- |
+| Weiche Verläufe, „Airbrush“-Glanz, Plastikhaut | flache Cel-Farben, 1–2 harte Schattentöne, keine Verläufe auf Figuren |
+| Gleich dicke, saubere Linien | Tusche mit wechselnder Strichstärke (G-Feder/Pinsel), dicke Außenkontur, feine Innenlinien |
+| Überall Leuchten und Bloom | Spot-Blacks (große schwarze Flächen), Rasterton-Punkte, Kreuzschraffur in Schatten |
+| Gemalte, fotorealistische Wolken | gezeichnete Hintergründe mit klaren Formen, Wasser als Tusche-Formen und Pinselwellen (klassischer japanischer Holzschnitt-Stil) |
+| Butterweiche, gleichmäßige Bewegung (typisch KI) | echtes Anime-Timing: Schlüsselposen, Halten, dann Explosion; Smear-Frames, Speedlines, Impact-Frames; 12 Zeichnungen/s für Figuren, 24 nur für Effekte und Schläge |
+| Morphing, Teile verschwinden | Start- + Endbild pro Aktion, kurze Clips |
+
+**Neuer Look-Block (für alle Schlüsselbilder):**
+
+```text
+hand-inked Japanese manga artwork turned into TV anime key animation: G-pen and brush ink lines with strong line-weight variation, thick outer contours, fine inner lines, solid spot blacks, screentone dot shading and cross-hatching in the shadows, flat cel colors with one or two hard-edged shadow tones, no gradients on characters, no airbrush, no glossy 3D shading, no soft glow except on energy, hand-drawn background with clear graphic shapes, water drawn as inked brush waves
+```
+
+**Stiltest V4 (vor der Folge, nur nach Ja):**
+
+| Posten | Credits |
+| --- | --- |
+| K1 (Ausholen in der Luft) + K2 (Faust gestreckt, Drache dreht den Kopf weg, Druckwelle schräg nach oben rechts) als handgetuschte Manga-Schlüsselbilder | 3 |
+| V1: Anime Studio „Düsteres Sakuga“, 12 Zeichnungen/s, 4 s, Start+Ende | 4 |
+| V2: Anime Studio „Schraffierte Posen-Oper“, 12 Zeichnungen/s, 4 s, Start+Ende | 4 |
+| V3: wie V1, aber 24 Zeichnungen/s (Vergleich flüssig vs. Anime-Timing) | 4 |
+| **Summe** | **15** |
+
+**Fehleranalyse für den Test (Checkliste §13):**
+- K1 und K2: gleiche Seite (er links, Drache rechts), gleicher Himmel, gleiches Licht (goldene Stunde, Sonne links tief), gleicher Hautton, weiße Haare, keine zusätzlichen Kleidungsteile.
+- K2: Drachenkopf sichtbar weggedreht (Lücke zwischen Faust und Kopf), damit „verfehlt“ eindeutig ist.
+- Druckwelle startet an der Faust.
+- Drache mit sichtbarem Hals und Körper, kein schwebender Kopf.
+- Er ist groß im Bild (halbnah), nicht winzig.
