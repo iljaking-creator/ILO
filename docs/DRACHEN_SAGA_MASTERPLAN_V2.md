@@ -46,7 +46,7 @@ Am Ende wird er das Gleichgewicht zwischen Meer und Himmel.
 | Figur | Aussehen | Änderungen seit Test |
 | --- | --- | --- |
 | **Schüler** | ~20 J., wilde nach oben stehende weiße Haare mit blondem Schimmer, türkise Augen, dünne Narbe durch die Augenbraue, schwarzer Choker, schwarzes ärmelloses Oberteil mit Stehkragen, weiße Schärpe, weiße Handbandagen, weite dunkle Hose an den Knöcheln gewickelt, schwarze Tabi-Schuhe. Aura: türkiser Wind. Volle Kraft: schwarz-weißer Tusche-Sturm mit türkisen Blitzen, Siegel-Augen. | **Kein Tattoo mehr.** |
-| **Meister** | ~58 J., lange silbergraue Mähne locker gebunden, **nur Ziegenbart**, **Narbe quer über die Nase**, amber-goldene Augen, dunkelgrüner Haori mit grauem Fellkragen, Kimono, Hakama. Aura: ruhiges Gold-Weiß. **Einzigartiges Merkmal: offen (Entscheidung D1)**. | Vollbart → Ziegenbart, Wangennarbe entfernt, neues Merkmal |
+| **Meister** | ~58 J., lange silbergraue Mähne locker gebunden, **nur Ziegenbart**, **Narbe quer über die Nase**, amber-goldene Augen, dunkelgrüner Haori mit grauem Fellkragen, Kimono, Hakama. Aura: ruhiges Gold-Weiß. **Einzigartiges Merkmal: linkes Auge blind, milchig-weiß (entschieden 19.12.)**. | Vollbart → Ziegenbart, Wangennarbe entfernt, neues Merkmal |
 | **Seedrache** | Blatt B: riesiger gepanzerter Schlangenkörper ohne Beine, tief-türkisblau, helle Bauchplatten, elfenbeinfarbene Hörner, durchsichtige Schleierflossen mit violett leuchtenden Rändern, Barteln, Augen blau. Zorn: Augen tief blauviolett, grau-schwarze Sturmwasser-Aura. | – |
 | **Himmelsdrache** | Weiß schimmerndes Fell-Gefieder, wolfsartiger Kopf, riesige Flügel, langer heller Schweif, Augen hellgrau-weiß. Zorn: goldenes Glühen. | Blatt fehlt noch |
 | **Mini-Himmelsdrachen** | Vogelartige kleine Version, gleiche Farben. | Blatt fehlt noch |
@@ -311,3 +311,30 @@ Kennzahl der Ziel-Tabelle (Abschnitt 0). Das wird bei jedem Schnitt nachgemessen
 3. **D3** Start + **Ja zu Phase 1** (Flash-Test ~17 Credits).
 4. **Ja zu Soundeffekt-Downloads** aus der Epidemic-Bibliothek (verbraucht Higgsfield-Kontingent, keine Credits laut Anzeige; Menge wird vorher genannt).
 5. Danach: **Ja zu Phase 2** (Vorproduktion ~40 Credits).
+
+## 18. Entscheidungen (19.12.2026)
+
+- **D1:** Meister bekommt ein **blindes, milchig-weißes linkes Auge**, dazu Ziegenbart und die Narbe quer über die Nase.
+- **Soundeffekte:** Epidemic-Downloads freigegeben (sparsam, nur wenn nötig).
+- **D2:** Budget-Rahmen **500–900 Credits** → Stufe **Mix (~825)**.
+- **D3:** Phase 0 (Schnitt-Demo, 0 Credits) läuft; Phase 1 wartet auf ein klares Ja.
+
+## 19. Ergebnis Phase 0 + Phase 1 (19.12.2026)
+
+**Phase 0 (0 Credits):** Schnitt-Demo aus altem Material → `/tmp`-Demo an Nutzer geschickt.
+**Phase 1 (17 Credits):** Blatt ohne Tattoo (1) + Startbild Schuh auf Wasser (1) + Seedance 2.6 Flash 10 s Multi-Shot (15).
+Datei: `entwuerfe/video/drachen_v2_flashtest.mp4`. Kontostand danach: 938,12.
+
+| Kennzahl | Lugia | Test 1 | **Flash-Test V2** | Ziel |
+| --- | --- | --- | --- | --- |
+| Ø Einstellungslänge | 1,14 s | 3,71 s | **1,20 s** ✓ | 0,6–1,5 s |
+| Bewegung | 8,9 | 3,8 | **7,8** (+105 %) | ≥ 9 |
+| Schnelle Momente | 18 % | 3 % | **6,6 %** | ≥ 20 % |
+| Hook | ~1 s | 15 s | **0 s** ✓ | ≤ 1 s |
+| Physikfehler | – | 2 | **0** ✓ | 0 |
+
+**Erkenntnisse:**
+- Flash setzt alle 6 Einstellungen eines Multi-Shot-Prompts um, Figur und Drache bleiben gleich, Physik korrekt.
+- Schwäche: Nach dem Ausbruch steht der Drache ~2,5 s fast still (frontale Pose). → Ausbruch nur 1–1,5 s nutzen,
+  sofort Folge-Action (Schild) anschneiden; Ausbruch-Momente als Hero (Seedance 2.6) mit „continuous violent motion“.
+- Schnelle Momente entstehen in Kampf-Sequenzen (Schild, Kombos) – die kamen im Test noch nicht vor.
