@@ -109,3 +109,16 @@ TALK. No dialogue, no captions.
 - Kein dunkles, einfarbiges Bild länger als 0,5 s
 
 Danach: Stil festlegen → restliche Blätter → Folge 1.
+
+## 6. Update: Flüssigkeit & Shounen-Stil (Nutzerwunsch)
+
+- **24 neue Zeichnungen pro Sekunde** (`fps: 24`, Maximum des Anime Studios) in allen Clips. TV-Anime zeichnet meist nur 8–12 pro Sekunde, 24 nur bei den besten Kampfszenen (Sakuga). Wir nehmen immer 24.
+- **Mehr Action pro Sekunde** (der eigentliche Unterschied):
+  - jede Einstellung mit Ausholen → Treffer → Wegschleudern → Reaktion
+  - Smear-Frames, Speedlines, Tusche-Treffer-Frames
+  - Kamerafahrt am Körper bei Beschleunigung
+  - `direction: "fight"` bei Kampfclips
+- **Stil:** Genre-Look klassischer Shounen-Kampfanime (kräftige Konturen, harte Schatten, Speedlines, Energie-Auren). Kein Kopieren bestimmter Serien oder Figuren.
+  - ★ Vorlage „Shounen-Action“
+  - Alternativen: „Handgezeichneter Anime-Film“, „Düsteres Sakuga“
+- **Optional im Schnitt:** Zwischenbilder auf 48–60 fps berechnen (kostenlos, ffmpeg). Nur wenn ein Test keine Verzerrungen zeigt; bei Anime oft „Seifenoper-Look“.
