@@ -183,3 +183,37 @@ Schnitt-Ziel ~35 s: kalter Einstieg mit 0,8 s „Himmel spaltet sich“ aus Clip
 - 4 Startbilder 2K: 6
 - 4 × 10 s Entwurf 480p: 40
 - **Summe ~47,75** (Freigabe 52)
+
+## 10. Ergebnis Folge 1 – Entwurf 480p (50,75 Credits, Kontostand 853,62)
+
+**Jobs (für die 1080p-Fertigstellung per `draft_job_id`):**
+
+| Clip | Job |
+| --- | --- |
+| Clip 1 | ec53f5b4 |
+| Clip 2 | 1861224a |
+| Clip 3 | de94ca88 |
+| Clip 4 | 034ca153 |
+| Himmelsdrache-Blatt | db3c2660 (misslungen: steht aufrecht wie ein Wolfsmensch → vor Folge 2 neu) |
+
+**Dateien:**
+- Startbilder: `entwuerfe/startbilder/f1_sb1–4.png` (sb1/sb3 neu ohne Schal)
+- Schnitt: `entwuerfe/video/folge1_entwurf_480p.mp4`
+- Schnittskript: `docs/folge1_schnitt.sh`
+
+| Kennzahl | Lugia | **Folge 1** |
+| --- | --- | --- |
+| Länge | – | 36,8 s |
+| Ø Einstellung | 1,14 s | **1,19 s** |
+| Bewegung | 8,93 | **14,82** |
+| Schnelle Momente | 18 % | **36,8 %** |
+
+**Geprüft:**
+- ✓ Auf dem Wasser: Gehen, Stehen, Kampfstellung, Landung auf einem Knie
+- ✓ Mimik: Grinsen, zusammengebissene Zähne, Schweiß, Augen-Close-up
+- ✓ Effekte: Kuppel mit Rissen, Tusche-Treffer, Wassersäule
+
+**Offen:**
+- Ausweichen (Clip 3): Gischt um die Hüfte ist uneindeutig → im Schnitt gekürzt.
+- Himmelsspalt: senkrechter Lichtstrahl, in Clip 4 schräg → Winkel uneinheitlich.
+- Musik ist ein Platzhalter (22-s-Stück, zweimal gelegt).
