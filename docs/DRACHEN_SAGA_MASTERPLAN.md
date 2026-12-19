@@ -333,3 +333,10 @@ Vorschlag zur Umsetzung (★ Empfehlung):
 | 25 | Aufprall in Felswand | 1, 2, 3, 7, 11, 12 |
 | 26 | Drachenauge, böser Blick | 5, 8, 10 |
 | 23 | Ausweichen / Nachbild | 1, 2, 4, 7, 9, 10, 12 |
+
+**Augen und Zorn-Farben der Drachen:**
+- **Himmelsdrache:** Augen hellgrau-weiß (passend zum Körper). Im Zorn: goldenes Glühen in Augen und Aura.
+- **Seedrache:** Augen blau. Im Zorn: Augen tiefblau-violett glühend (wie seine Leuchtfäden),
+  dazu eine grau-schwarze Aura wie Sturmwasser.
+- So sind beide Drachen im Zorn klar unterscheidbar (Gold gegen Dunkelgrau) und
+  nicht mit der schwarz-weißen Tusche-Aura des Schülers zu verwechseln (die hat türkise Blitze).
