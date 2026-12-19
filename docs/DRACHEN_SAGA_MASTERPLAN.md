@@ -1,4 +1,4 @@
-# Drachen-Saga – Masterplan (Teil 1 + Teil 2)
+# Drachen-Saga – Masterplan (3 Folgen)
 
 Eigene Figuren, Anime-Kampfstil, TikTok-Format 9:16.
 Held: Name noch offen (Vorschläge: **Koto**, **Senni**). Rolle: die Mitte und die
@@ -23,79 +23,116 @@ Gerechtigkeit zwischen Meer und Himmel.
 | **Held** | 18–25 Jahre, Haare nach oben gestylt, blond oder weiß. Kampfkünstler (Konzept folgt später). Kämpft ohne Waffen, nur Fäuste und Tritte. Kann einen runden Schutzschild (Kuppel) erzeugen. |
 | **Seedrache** | Riesiger Leviathan, Schlangenkörper, Türkis/Dunkelblau, Flossen statt Flügel, leuchtende Kiemen und Augen. |
 | **Himmelsdrache** | Weiß-silbern, große Federflügel, Wolkenmähne, goldene Augen, gewaltiger Schrei. |
-| **Kleine Himmelsdrachen** | 10–20 Stück, kleinere Version des Himmelsdrachen, greifen im Sturzflug an. |
+| **Kleine Himmelsdrachen** | Kleinere Version des Himmelsdrachen. Wirken wie 10–20 Stück, pro Einstellung aber nur 1–5 zu sehen (siehe Regeln). |
 
-## 3. Teil 1 – „Der Hüter zwischen Meer und Himmel“ (~110 Sek.)
+## 3. Regeln, damit die KI sauber arbeitet
 
-| # | Sek. | Einstellung | Prompt (Englisch, für das Video-Modell) |
+1. **Eine Aktion pro Einstellung**, 2–5 Sekunden. Lange Abläufe werden zerschnitten.
+2. **Jede Einstellung startet von einem Startbild**, das mit den Charakterblättern
+   erstellt wird. So bleiben Gesicht, Haare und Drachen gleich.
+3. **Gesicht nur in Schlüsselmomenten nah zeigen.** Sonst Rücken, Silhouette,
+   Gegenlicht oder Totale. Weniger Gelegenheit für abweichende Gesichter.
+4. **Schwarm:** In der Totale dürfen viele kleine Drachen als Silhouetten fliegen.
+   Im Nahkampf nur 1–2 Drachen pro Einstellung. Schnelle Schnitte machen daraus
+   einen großen Schwarm.
+5. **Kampf-Kombos:** Kurze Einstellungen, Aufprall-Blitze, Speedlines, Gegenlicht.
+   Keine Nahaufnahmen von Händen in voller Bewegung.
+6. **Große Effekte ohne Figuren** (Himmel spaltet sich, Wassersäule, Sonne bricht
+   durch) als eigene Einstellungen. Die gelingen am besten und sind die Wow-Momente.
+7. **Text, Musik und Sound kommen im Schnitt dazu**, nicht aus dem Video-Modell.
+8. **★ = Seedance 2.6 (720p)** für Wow-Momente, alles andere **Kling 4.5 (1080p)**.
+   Jede Einstellung zuerst als 480p-Entwurf testen.
+
+## 4. Folge 1 – „Angriff aus der Tiefe“ (~59 Sek.)
+
+| # | Sek. | Einstellung | Prompt (Englisch) |
 | --- | --- | --- | --- |
-| 1 | 5 | Totale: Ozean im Morgengrauen, Felsinseln, Held steht auf dem Wasser | Aerial drone shot over an endless calm ocean at dawn, small rocky islets, a lone martial artist standing on the water surface, slow push-in |
-| 2 | 4 | Nah: Held bindet Gürtel und Handbandagen, Wind im Haar | Close-up, the hero tightens his belt and hand wraps, hair moving in sea wind, calm focused face |
-| 3 | 4 | Trainingsstellung, ruhiger Atem, Wellenringe unter den Füßen | The hero slides into a martial arts stance, ripples spreading from his feet, slow breathing |
-| 4 | 4 | Unter Wasser: gigantischer Schatten steigt auf | Underwater shot looking up, a colossal serpentine shadow rising fast toward the hero's feet |
-| 5 | 5 | Seedrache bricht hinter ihm aus dem Wasser, Maul weit offen | The sea dragon explodes out of the ocean behind the hero, jaws wide open, massive water spray, low angle |
-| 6 | 3 | Extreme Nahaufnahme: Augen des Helden zucken zur Seite | Extreme close-up of the hero's eyes flicking sideways, reflection of the dragon in his pupils |
-| 7 | 5 | Kreisrunder Schild blitzt auf, Zähne prallen ab, Funken | A glowing circular dome shield snaps up around the hero, the dragon's teeth slam into it, sparks and shockwave rings |
-| 8 | 4 | Drache beißt ins Leere, nur ein Nachbild bleibt | The dragon bites through an afterimage, the hero is gone, water collapses |
-| 9 | 4 | Held schwebt hoch oben, Aura flammt auf | The hero hovers high above, dual turquoise and white-gold aura flaring, clouds behind |
-| 10 | 6 | Luftkampf: Drache schnellt hoch, Held dreht ab, Tritt | Mid-air battle, the sea dragon lunges upward, the hero flips over its head and lands a spinning kick |
-| 11 | 6 | Faust verfehlt knapp, die Druckwelle spaltet den halben Himmel | The hero's punch misses by inches, a massive shockwave splits the clouds across half the sky |
-| 12 | 4 | Druckwelle schleudert den Seedrachen tief ins Meer | The shockwave slams the sea dragon down into the ocean |
-| 13 | 5 | Riesige Wassersäule bis fast an die Wolken | A gigantic column of water erupts upward almost reaching the split clouds |
-| 14 | 5 | Tropfen fallen in Zeitlupe, oben bildet sich ein Wolkenstrudel | Slow-motion droplets raining down, sunlight through the cloud split, a vortex forming in the sky hole |
-| 15 | 5 | Held landet, geht in die Hocke, beobachtet das Wasser | The hero lands softly on the water, crouches, watching the dark surface |
-| 16 | 6 | Totale: Held winzig, Himmelsdrache sinkt durch den Wolkenspalt | Extreme wide shot, the tiny hero below, a majestic sky dragon slowly descending through the cloud split |
-| 17 | 5 | Gewaltiger Schrei, Druckwelle über Wolken und Meer | The sky dragon roars, shockwave rippling through clouds and ocean surface |
-| 18 | 3 | Held schaut nach oben, große Augen, staunend | Close-up, the hero looks up with wide amazed eyes, wind blowing |
-| 19 | 5 | 10–20 kleine Himmelsdrachen im Sturzflug | A swarm of small sky dragons diving down toward the hero in a steep dive |
-| 20 | 8 | Kampfkunst-Kombo, Drachen hüpfen übers Wasser und versinken | The hero fights them barehanded, punches and kicks, each dragon flies off and skips across the water like a stone, then sinks |
-| 21 | 5 | Ein Drache kracht gegen eine Felswand, Krater, bleibt liegen | A small sky dragon is kicked into a rocky island cliff, crater impact, rubble, it lies still |
-| 22 | 6 | Schnelle Schnitte: weitere Treffer | Fast cuts of more strikes, impact flashes, water splashes |
-| 23 | 5 | Stare-down: Himmelsdrache starrt böse, Held ballt die Fäuste | The sky dragon glares down, the hero clenches his fists, tension, wind |
+| 1 | 4 | Totale: Ozean im Morgengrauen, Felsinseln, Held winzig auf dem Wasser | Aerial drone shot over an endless calm ocean at dawn, small rocky islets, a lone martial artist standing on the water, slow push-in |
+| 2 | 4 | Nah: Hände binden Bandagen, Haare im Wind | Close-up of hands tightening white hand wraps, spiky hair moving in the sea wind, soft morning light |
+| 3 | 4 | Trainingsstellung von hinten, Wellenringe | Back view, the hero slides into a martial arts stance, ripples spreading from his feet |
+| 4 | 3 | Unter Wasser: riesiger Schatten steigt auf | Underwater shot looking up at the hero's feet, a colossal serpentine shadow rising fast from the deep |
+| 5 | 4 | ★ Seedrache bricht hinter ihm hervor, Maul offen | The sea dragon explodes out of the ocean behind the hero, jaws wide open, massive spray, low angle |
+| 6 | 2 | Extreme Nahaufnahme: Augen zucken zur Seite | Extreme close-up, the hero's eyes flick sideways, dragon reflected in his pupils |
+| 7 | 4 | ★ Kuppel-Schild, Zähne prallen ab | A glowing circular dome shield snaps up around the hero, the dragon's teeth slam into it, sparks and shockwave rings |
+| 8 | 3 | Drache beißt durch ein Nachbild | The dragon bites through a fading afterimage, the hero is gone, water collapses |
+| 9 | 3 | Held hoch am Himmel, Aura flammt auf (von unten) | Low angle, the hero hovers high in the sky, dual turquoise and white-gold aura flaring |
+| 10 | 4 | Luftkampf in der Totale: Drache schnellt hoch, Held springt über ihn | Wide shot, the sea dragon lunges upward, the hero flips over its head, silhouettes against bright clouds |
+| 11 | 3 | Faust im Vordergrund verfehlt knapp, Aufprall-Blitz | Over-the-shoulder, the hero's punch misses the dragon by inches, impact flash, speed lines |
+| 12 | 4 | ★ Der halbe Himmel spaltet sich (ohne Figuren) | A massive shockwave tears the clouds apart in a straight line across half the sky, light pouring through |
+| 13 | 3 | Druckwelle schleudert den Drachen nach unten | The shockwave slams the sea dragon down toward the ocean |
+| 14 | 4 | ★ Riesige Wassersäule bis fast zu den Wolken (ohne Figuren) | A gigantic column of water erupts upward almost reaching the split clouds |
+| 15 | 4 | Tropfen in Zeitlupe, Wolkenstrudel im Spalt | Slow-motion droplets raining down, a vortex forming in the hole in the clouds |
+| 16 | 3 | Held landet, geht in die Hocke, beobachtet das Wasser | The hero lands softly on the water, crouches, watching the dark surface |
+| 17 | 3 | Cliffhanger: riesiger Schatten gleitet über das Wasser, ferner Schrei | A huge winged shadow glides across the ocean surface, distant roar, fade to black |
 
-**Ende Teil 1:** Cliffhanger, Text „Fortsetzung folgt…“.
+Text am Ende: „Fortsetzung folgt…“
 
-## 4. Teil 2 – „Das Gleichgewicht“ (~55 Sek.)
+## 5. Folge 2 – „Der Himmelsdrache“ (~59 Sek.)
 
-| # | Sek. | Einstellung |
-| --- | --- | --- |
-| 1 | 5 | Himmelsdrache greift an (Sturm- und Blitzatem) |
-| 2 | 6 | Held kontert in der Luft |
-| 3 | 5 | Der Seedrache taucht wieder auf |
-| 4 | 6 | Die beiden Drachen kämpfen kurz gegeneinander |
-| 5 | 5 | Held landet zwischen ihnen, hebt die Hände, beruhigt beide |
-| 6 | 6 | Er zeigt etwa 70 % seiner Macht: zweifarbige Aura-Säule, Meer und Himmel beben |
-| 7 | 5 | Beide Drachen halten inne und weichen zurück |
-| 8 | 5 | Die Sonne bricht durch, goldenes Licht |
-| 9 | 6 | Der Seedrache versinkt in der Tiefe, der Himmelsdrache steigt in die Wolken |
-| 10 | 5 | Schlussbild: Held in der Mitte, Horizont zwischen Meer und Himmel |
+| # | Sek. | Einstellung | Prompt (Englisch) |
+| --- | --- | --- | --- |
+| 1 | 3 | Rückblick: 3 Sek. aus Folge 1 (kostenlos, nur Schnitt) | – |
+| 2 | 5 | ★ Totale: Held winzig, Himmelsdrache sinkt durch den Wolkenspalt | Extreme wide shot, the tiny hero below, a majestic sky dragon slowly descending through the cloud split |
+| 3 | 4 | ★ Gewaltiger Schrei, Druckwelle über Meer und Wolken | The sky dragon roars, a shockwave ripples through the clouds and flattens the ocean surface |
+| 4 | 2 | Held schaut nach oben, große Augen, staunend | Close-up, the hero looks up with wide amazed eyes, wind blowing |
+| 5 | 4 | Schwarm in der Totale: viele kleine Drachen als Silhouetten im Sturzflug | Wide shot, a swarm of small sky dragons as silhouettes diving out of the clouds |
+| 6 | 3 | Ein Drache stürzt auf die Kamera zu, Faustschlag | A small sky dragon dives toward camera, the hero's fist meets it, impact flash |
+| 7 | 3 | Aus der Ferne: Drache hüpft 3× übers Wasser | Distant shot, a small dragon skips across the water like a stone three times |
+| 8 | 3 | Drehtritt trifft 2 Drachen | Spinning kick hits two small dragons at once, speed lines |
+| 9 | 3 | Drachen hüpfen weiter und versinken | Two small dragons skip across the waves and sink beneath the surface |
+| 10 | 4 | Kombo als Silhouette gegen die Sonne | Silhouette against the sun, rapid punches and kicks, small dragons flying off, impact flashes |
+| 11 | 3 | Tritt schleudert einen Drachen Richtung Felsinsel | A kick sends a small dragon flying toward a rocky island |
+| 12 | 3 | Aufprall in der Felswand, Krater, Geröll | The small dragon crashes into a cliff wall, crater forms, rubble falls |
+| 13 | 3 | Danach: Drache liegt im Krater | The small dragon lies still in the crater, dust settling |
+| 14 | 3 | Schnelle Treffer-Montage | Fast cuts of strikes, water splashes, impact flashes |
+| 15 | 4 | Letzte kleine Drachen fliehen, Wasser wird ruhig | The last small dragons retreat into the clouds, the ocean calms |
+| 16 | 5 | Himmelsdrache starrt böse herab (Nahaufnahme Auge) | Close-up of the sky dragon's glowing gold eye narrowing, glaring down |
+| 17 | 4 | Held ballt die Fäuste, Aura flackert | The hero clenches his fists, aura flickering, wind whipping his hair |
 
-## 5. Produktionsablauf
+Text am Ende: „Fortsetzung folgt…“
+
+## 6. Folge 3 – „Das Gleichgewicht“ (~52 Sek.)
+
+| # | Sek. | Einstellung | Prompt (Englisch) |
+| --- | --- | --- | --- |
+| 1 | 4 | ★ Himmelsdrache greift mit Sturm- und Blitzatem an | The sky dragon unleashes a storm breath of wind and lightning toward the hero |
+| 2 | 4 | Held blockt mit dem Kuppel-Schild in der Luft | The hero blocks the blast with his glowing dome shield mid-air |
+| 3 | 4 | Der Seedrache taucht wieder auf | The sea dragon bursts out of the ocean again, roaring |
+| 4 | 5 | ★ Die beiden Drachen kämpfen gegeneinander (ohne Held) | Wide shot, the sea dragon and the sky dragon clash above the ocean, water and lightning |
+| 5 | 3 | Held landet zwischen ihnen (Totale) | Wide shot, the hero lands on the water exactly between the two dragons |
+| 6 | 3 | Er hebt beide Hände | The hero raises both open hands toward the dragons |
+| 7 | 5 | ★ 70 % seiner Macht: zweifarbige Aura-Säule, Meer und Wolken beben | A towering pillar of turquoise and white-gold aura erupts from the hero, the ocean and clouds tremble |
+| 8 | 3 | Beide Drachen erstarren | Both dragons freeze, eyes widening |
+| 9 | 4 | Beide senken die Köpfe und weichen zurück | Both dragons lower their heads and back away slowly |
+| 10 | 4 | Die Sonne bricht durch (ohne Figuren) | The sun breaks through the clouds, golden light spreading across the ocean |
+| 11 | 4 | Seedrache versinkt in der Tiefe | The sea dragon sinks peacefully into the deep blue water |
+| 12 | 4 | Himmelsdrache steigt in die Wolken | The sky dragon rises into the glowing clouds |
+| 13 | 5 | Schlussbild: Held in der Mitte, Horizont zwischen Meer und Himmel | The hero stands alone on the calm ocean, the horizon dividing sea and sky, golden light, slow pull-back |
+
+## 7. Produktionsablauf
 
 1. Konzept des Helden auswählen und Namen festlegen.
-2. Charakterblätter für Held, Seedrache und Himmelsdrache (je ~1 Credit).
-3. Pro Einstellung ein Startbild (je ~1 Credit) mit den Charakterblättern als Referenz.
-4. Video pro Einstellung, mit 2 Test-Einstellungen anfangen (Nr. 7 und Nr. 11).
-5. Musik und Sound, danach Schnitt.
+2. Charakterblätter für Held, Seedrache und Himmelsdrache (einmalig).
+3. Pro Einstellung ein Startbild mit den Charakterblättern als Referenz.
+4. Jede Einstellung als 480p-Entwurf, gute Entwürfe final rendern.
+5. Musik (TikTok-Bibliothek), Sound und Schnitt, Text-Einblendungen.
 6. Beim Upload „KI-generiert“ kennzeichnen.
 
-## 6. Kosten (Higgsfield-Preise, Dezember 2026)
+**Jeder Schritt, der Credits kostet, braucht vorher ein klares Ja.**
 
-| Variante | Teil 1 (~110 Sek.) | Teil 2 (~55 Sek.) |
+## 8. Kosten (Higgsfield-Preise, Dezember 2026)
+
+Preise: Kling 4.5 Entwurf 480p = 1 Credit/Sek., final 1080p = 2,5 Credits/Sek.;
+Seedance 2.6 720p = 7 Credits/Sek.; Bild = ~1 Credit.
+Gerechnet mit 1,5 Versuchen pro Einstellung.
+
+| | Spar-Modus (nur Kling) | Gemischt (★ in Seedance) |
 | --- | --- | --- |
-| Günstig: Kling 4.5, Entwürfe in 480p, final 1080p | ~500–650 Credits | ~250–350 Credits |
-| Gemischt: Effekt-Einstellungen in Seedance 2.6 720p, Rest in Kling | ~900–1.100 Credits | ~450–550 Credits |
-| Maximum: alles Seedance 2.6 1080p | ~3.500–4.000 Credits | ~1.800–2.000 Credits |
+| Charakterblätter (einmalig) | ~10–20 | ~10–20 |
+| Folge 1 (~59 Sek.) | ~250–300 | ~350–450 |
+| Folge 2 (~59 Sek.) | ~230–280 | ~300–400 |
+| Folge 3 (~52 Sek.) | ~200–260 | ~300–400 |
+| **Ganze Saga** | **~700–860** | **~960–1.270** |
 
-Bilder (Charakterblätter und Startbilder): ~40–60 Credits pro Teil.
-
-## 7. Spar-Strategie für viele Filme
-
-- Charakterblätter nur einmal bauen und in jeder Folge wiederverwenden.
-- Jede Einstellung zuerst als 480p-Entwurf (Kling, 1 Credit/Sek.), final nur die guten.
-- Hauptmodell Kling 4.5 (2,5 Credits/Sek. in 1080p); Seedance nur für 3–4 Wow-Einstellungen.
-- Folgen von 45–60 Sek. mit Cliffhanger statt einem langen Film.
-- Musik aus der TikTok-Bibliothek, kein Extra-Generieren.
-
-Richtwert Spar-Modus: **~250–330 Credits pro Folge von ~55 Sek.**
-Die Saga als 3 Folgen (Teil 1 geteilt + Teil 2): **~750–1.000 Credits**.
+Empfehlung: Folge 1 gemischt (erster Eindruck), Folgen 2 und 3 im Spar-Modus.
+Das ergibt **~850–1.050 Credits** für die ganze Saga.
