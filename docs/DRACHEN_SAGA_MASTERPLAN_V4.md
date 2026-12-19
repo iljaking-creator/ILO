@@ -101,3 +101,24 @@ Fazit: Der Clip ist kein durchgehender Render, sondern eine **Highlight-Montage 
 4. **Effekte riesig:** Kuppel, Druckkegel und Riss füllen das halbe Bild.
 5. **Highlight-Schnitt:** pro Clip nur die beste Spitze (0,5–2 s), nie den ruhigen Start; Salven + Ruhe, auf Musik geschnitten; 3 Arten Impact-Bilder.
 6. **Steigerung:** Erwachen → Schild → Kuppel-Explosion → Kombo → Himmelsriss → Wassersäule → Himmelsdrache (größter Maßstab zum Schluss).
+
+## 9. Neue Referenzen: „Vom Manga zum Anime – Claude + Kling 4.5" (3 Clips, Higgsfield-Anzeige)
+
+- Bildschirm-Aufnahmen: oben der fertige Anime, unten **eine einzige Manga-Seite** (Schwarz-Weiß, 3 Panels, Rasterfolie, Speedlines).
+- Der Anime folgt den Panels als Einstellungen: gleiche Komposition, gleiche Posen, gleiche Kamera – nur koloriert und bewegt (Kling 4.5 = Basis von Anime Studio).
+- Messwerte nicht aussagekräftig (abgefilmter Bildschirm).
+- Warum es sauber wirkt: Die Seite legt **Bildaufbau, Linien, Figuren und Abfolge** fest; die KI muss nichts erfinden, nur ausmalen und bewegen.
+- Entspricht dem Anime-Studio-Weg „Referenz-Board als Startbild": Seite = `start_image`, Panels im Text als REFERENCE SHEET benannt, harter Schnitt in die Vollbild-Action, Seite nie wieder zeigen. Proportionen der Seite = Proportionen des Videos → **Hochformat-Seite für 9:16**.
+
+## 10. Methode V5: Erst der Manga, dann der Anime
+
+1. Folge 1 als **Manga mit 6 Hochformat-Seiten**, je 3 Panels (eine Szene pro Seite), mit Seedream 5.5 + Figuren-Referenzen gezeichnet. Learnings aus der Kling-Referenz eingebaut: Großaufnahmen, Vogel-/Froschperspektive, riesige Effekte.
+   - S1 Erwachen: Gang auf dem Wasser · Ring zittert in die Tiefe · Auge springt auf
+   - S2 Ausbruch: Meer wölbt sich · Drache bricht heraus · Seitenblick-Grinsen
+   - S3 Schild: Maul stößt herab · Handfläche + Sechseck-Kuppel (Impact) · Stiefel rutschen
+   - S4 Kuppel bricht: Risse + Schrei · Kuppel platzt · ganzer Drache fliegt ins Meer
+   - S5 Kombo: Lauf den Hals hinauf · Schlag verfehlt + Druckkegel · Himmelsriss
+   - S6 Finale: Drehtritt auf den Kopf · Wassersäule · Landung auf dem Wasser + Himmelsdrache im Riss
+2. Seiten-Check (Sakkan-Liste) und Freigabe durch den Nutzer.
+3. Jede Seite = 1 Anime-Studio-Render (8 s, 480p, 24 fps, Farbdrehbuch Sturm-Dämmerung im Text), Panels als nummerierte Einstellungen.
+4. Schnitt: Board-Anfang wegschneiden, Seiten aneinander, Highlight-Regeln aus §8.
