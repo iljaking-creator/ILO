@@ -122,3 +122,22 @@ Danach: Stil festlegen → restliche Blätter → Folge 1.
   - ★ Vorlage „Shounen-Action“
   - Alternativen: „Handgezeichneter Anime-Film“, „Düsteres Sakuga“
 - **Optional im Schnitt:** Zwischenbilder auf 48–60 fps berechnen (kostenlos, ffmpeg). Nur wenn ein Test keine Verzerrungen zeigt; bei Anime oft „Seifenoper-Look“.
+
+## 7. Ergebnis Phase 2 V3 (33,75 Credits, Kontostand 904,37)
+
+Blätter (Anime Cast/Locations, je 1,75): `entwuerfe/sheets/v3_*.png`.
+Clip: Anime Studio, Shounen-Action, 1080×1920, 24 fps, 10 s (Job 65e5d02a). Schnitt: `entwuerfe/video/drachen_v3_anime_test.mp4`.
+
+| Kennzahl | Lugia | Gogeta | Flash V2 | **V3** |
+| --- | --- | --- | --- | --- |
+| Ø Einstellung | 1,14 s | 2,76 s | 1,20 s | **1,33 s** |
+| Bewegung | 8,93 | 8,10 | 7,79 | **10,28** ✓ |
+| Schnelle Momente | 18 % | 17 % | 6,6 % | **21,6 %** ✓ |
+| Auflösung | – | – | 720p | **1080p nativ** |
+| Neue Zeichnungen | – | – | – | **93 %** aller Frames |
+| Physikfehler | – | – | 0 | **0** |
+
+**Schwächen:**
+- Haare im Clip eher goldblond statt weißblond.
+- Drache nur per Text beschrieben, weil Referenzbilder im Studio 16:9 erzwingen.
+- Lösung für die Produktion: pro Einstellung ein senkrechtes Startbild aus den Blättern (Seedream, ~1 Credit), dann Studio-Clip mit Startbild → 9:16 und volle Figurentreue.
