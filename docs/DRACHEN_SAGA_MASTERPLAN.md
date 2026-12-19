@@ -250,3 +250,31 @@ Higgsfield-Sandbox mit ffmpeg.
 
 **Extra-Sparen:** Das letzte Bild einer Einstellung wird als Startbild der nächsten
 genommen (kostenlos herausgeschnitten). Spart Startbilder und macht die Übergänge flüssiger.
+
+## 13. Entscheidungen (Stand 19.12.2026)
+
+**Schüler** = Kombination aus Board 1 Nr. 3, 6, 7 (+ Nr. 8 für die volle Kraft) und Board 2 Nr. 5.
+Hintergrund: früher ein „böser Junge“ mit schwieriger Vergangenheit.
+
+Vorschlag zur Umsetzung (★ Empfehlung):
+- **Alter:** ca. 19–21.
+- **Haare:** weiß mit hellblondem Schimmer, wild nach oben (Form von Nr. 3, Farbe von Nr. 6 / Board 2 Nr. 5).
+- **Gesicht:** Narbe über Augenbraue und Wange, ernster Blick. Normal türkise Augen (Board 2 Nr. 5).
+- **Zeichen der Vergangenheit:** Halsband (Nr. 3) und ein Tattoo am Arm (Nr. 3), das in der vollen Kraft leuchtet.
+- **Kleidung:** schwarzes, eng anliegendes Oberteil mit Stehkragen (Nr. 7), ärmellos zum Kämpfen,
+  weiße Schärpe als Gürtel (Nr. 7), Handbandagen, weite dunkle Hose.
+- **Aura normal:** türkiser Wind.
+- **Volle Kraft (Nr. 8):** Haare noch wilder, Augen glühen weiß, Tattoo leuchtet, Aura wird zu einem
+  schwarz-weißen Tusche-Sturm mit türkisen Blitzen. Einsatz: Folge 3 (70 % Macht), evtl. Teaser in Folge 2.
+
+**Seedrache** = Kombination Board 3 Nr. 3, 9, 12.
+- ★ Massiver, eingerollter Schlangenkörper mit Panzerschuppen und Stacheln (Nr. 9), Farben und Eleganz
+  in Türkis-Blau (Nr. 3), durchscheinende Flossenflügel und violette Leuchtfäden (Nr. 12), die beim Angriff aufleuchten.
+
+**Himmelsdrache** = Kombination Board 4 Nr. 4, 5, 11.
+- ★ Kopf und Federpelz wie Nr. 4 (weiß, schillernd, wolfsartig), riesige Federschwingen wie Nr. 5,
+  langer eleganter Schweif und Lichtschein wie Nr. 11. Goldene, glühende Augen für den bösen Blick.
+- **Kleine Himmelsdrachen:** vogelartige Mini-Version (eher Nr. 11), schnell und schlank.
+
+**Offen:** Der Meister braucht ein neues Aussehen, weil der Schüler jetzt weiße Haare hat
+(sonst verwechselt man die beiden). Name des Schülers. Ort und Tageszeit, Himmelsspalt, Ton.
