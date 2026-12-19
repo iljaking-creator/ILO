@@ -431,3 +431,23 @@ Das Startbild legt Aussehen und Bildaufbau fest, der Video-Prompt beschreibt nur
 | Musik (eigene, 20 s) | ~3–9 |
 | Schnitt (ffmpeg in der Sandbox) | 0 |
 | **Summe** | **~103–109** |
+
+## 19. Ergebnis Testlauf erste 20 Sekunden (19.12.2026)
+
+Verbraucht: **88,2 Credits** (Limit 100). Kontostand danach: 955,12.
+
+| Posten | Modell | Credits |
+| --- | --- | --- |
+| 12 Startbilder (6 × 2) | Seedream 5.5, 1,5K | 12 |
+| Einstellungen 1, 2, 3 (je 4 s) | Kling 4.5, 1080p | 30 |
+| Einstellungen 4, 6 (je 3 s) | Kling 4.5, 1080p | 15 |
+| Einstellung 5 (4 s, mit Ton) | Seedance 2.6, 720p | 28 |
+| Musik 22 s | ElevenLabs Music v2.5 | 3,2 |
+| Schnitt | ffmpeg | 0 |
+
+Gewählte Startbilder: 1-V1, 2-V1, 3-V1, 4-V1, 5-V1, 6-V2. Video: `entwuerfe/video/drachen_saga_test20.mp4`.
+
+**Was funktioniert hat:** Alle 6 Clips beim ersten Versuch brauchbar (One-Hitter), Figuren bleiben gleich,
+Seedance-Ausbruch mit Ton sehr stark, Kling-Clips sauber und ruhig. Kling liefert auch eigenen Umgebungston.
+**Schwächen:** Einstellung 4 zeigt nackte Füße statt Schuhe. Einstellung 6: Augenzucken nur leicht.
+Einstellung 1: Kamerafahrt sehr dezent.
