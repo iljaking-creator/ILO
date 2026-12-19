@@ -324,3 +324,4 @@ Vorschlag zur Umsetzung (★ Empfehlung):
 | Board | Thema | Gewählt |
 | --- | --- | --- |
 | 17 | Auf dem Wasser stehen | 11 (+ 8) |
+| 18 | Bandagen binden | 1, 2, 3, 12 (+ 5, 8) |
