@@ -169,3 +169,84 @@ Das ergibt **~850–1.050 Credits** für die ganze Saga.
 - **Starker Einstieg:** In den ersten 2 Sek. schon Action oder der größte Wow-Moment als Teaser.
 - **Einheitliche Farbkorrektur** über das ganze Video.
 - **Erst am Ende hochskalieren**, nie die Entwürfe.
+
+## 10. Deine Referenz-Auswahl (Pinterest)
+
+| Bereich | Gewählte Bilder |
+| --- | --- |
+| Weißhaarige Figuren (Meister) | Board 1: Nr. 3, 4, 6, 7, 8 |
+| Blonde Figuren (Schüler) | Board 2: Nr. 5 |
+| Seedrache | Board 3: Nr. 3, 5, 9, 12 |
+| Himmelsdrache | Board 4: Nr. 1, 4, 5, 9, 11 |
+| Ozean & Felsen | Board 5: Nr. 1, 4, 7, 12 |
+| Wolkenspalt | Board 6: Nr. 1, 7, 10, 12 + Himmelsspalt aus dem Lugia-Video |
+| Kampf-Effekte | Board 7: alles passende |
+| Kampfposen | Board 8: alles außer Nr. 5 |
+
+**Himmelsspalt laut Lugia-Video (ca. 1:12–1:20), als Ablauf in 4 Schritten:**
+1. Energiestrahl schießt vom Meer senkrecht in die Wolken.
+2. Ringförmige Druckwellen laufen den Strahl entlang.
+3. Die Wolken reißen zu einem runden Loch auf, goldenes Licht strömt heraus.
+4. Das Licht legt sich golden über den Ozean.
+Wir bauen das in eigener Form nach (eigene Bilder, gleiche Wirkung): In Folge 1 reißt der
+Schlag den Himmel als Linie auf (Einstellung 12), danach öffnet sich der Spalt zu einem
+leuchtenden Strudel (Einstellung 15).
+
+## 11. Entscheidungsrunde (immer 3 Optionen, ★ = meine Empfehlung)
+
+**1. Schüler – Frisur** (Basis: Entwurf 3 + Board 2 Nr. 5)
+- ★ A: Hellblond, nach oben gestylt, kurze Seiten, türkise Spitzen, Stirnband, Narbe auf der Wange.
+- B: Silber-blond, Undercut, oben lang und nach hinten-oben.
+- C: Schwarz nach oben mit einer weißen Strähne (Verbindung zum Meister).
+
+**2. Meister** (Basis: Entwurf 2 + Board 1)
+- ★ M1 „Ruhiger Großmeister“: lange weiße Haare im Zopf, Narbe, schwarzer Stehkragen-Mantel (Nr. 7), gold-weiße Aura.
+- M2 „Sturm-Meister“: weiße Haare wild nach oben (Nr. 3/4), Narben, goldene Blitz-Aura.
+- M3 „Schatten-Meister“: weiße Haare, weißer Gi (Nr. 6), leuchtende Augen, Tusche-Aura (Nr. 8).
+
+**3. Seedrache** (Board 3)
+- ★ S1 „Leviathan mit Leuchten“: Schlangenkörper wie Nr. 3/9, Türkis-Blau, plus Leuchtfäden wie Nr. 12.
+- S2 „Gepanzerter Urzeit-Drache“: wie Nr. 5, Panzerkopf, rote Stacheln als Kontrast.
+- S3 „Tiefsee-Leuchtdrache“: wie Nr. 12, durchscheinende Flossenflügel, violett-pinkes Leuchten.
+
+**4. Himmelsdrache** (Board 4)
+- ★ H1 „Sturmschwinge“: Körper wie Nr. 9 (weiß, dunkelblaue Flügelkanten, bedrohlich) + Federn wie Nr. 4.
+- H2 „Federdrache“: wie Nr. 4/11, flauschig, elegant, wolfsartiger Kopf.
+- H3 „Wolkengott“: wie Nr. 1/5, langer schlanker Körper, schillernde Federflügel.
+
+**5. Ort und Tageszeit** (Board 5)
+- ★ O1: Goldene Stunde wie Nr. 4, türkises Wasser, grüne Felsinseln (episch, verdeckt Fehler).
+- O2: Morgengrauen mit Klippen wie Nr. 1 (ruhig, realistisch).
+- O3: Dämmerung mit Sternen wie Nr. 7 (magisch, dunkler).
+
+**6. Himmelsspalt** (Board 6 + Lugia-Video)
+- ★ K1: Linie quer über den Himmel (Nr. 10/12), danach rundes Licht-Loch wie im Lugia-Video.
+- K2: Senkrechte Lichtsäule (Nr. 7).
+- K3: Nur rundes Licht-Loch mit Strahlen (Nr. 1).
+
+## 12. Genaue Kosten (Higgsfield-Preise, abgefragt am 19.12.2026)
+
+Preise: Kling 4.5 Entwurf 480p = 4 Credits pro 4 Sek., final 1080p = 10 Credits pro 4 Sek.;
+Seedance 2.6 720p = 28 Credits pro 4 Sek.; Bild = 1 Credit; Stimme = 0,3 Credits pro Satz;
+eigene Musik 60 Sek. (ElevenLabs Music) = 8,72 Credits.
+
+**Erste ~20 Sekunden (Einstellungen 1–6):**
+
+| Posten | Credits |
+| --- | --- |
+| Charakterblätter Schüler, Meister, Seedrache (je 2 Varianten) | 6 |
+| Startbilder (6 Einstellungen × 2 Varianten) | 12 |
+| Kling-Entwürfe 18 Sek. (inkl. Wiederholungen) | 18–36 |
+| Kling final 1080p, 18 Sek. | 45 |
+| Seedance Einstellung 5 (Seedrache bricht hervor) | 28–56 |
+| Stimme Meister („Zeig mir, wie stark du geworden bist.“) | 0,3 |
+| **Summe** | **~110–155 (realistisch ~135)** |
+
+**Ganze Folge 1 (~59 Sek.):** ~330–460 Credits (realistisch ~395), inkl. eigener Musik.
+
+**Kostenlose Arbeiten:** Planung, Prompts, Preisabfragen, Pinterest, Video-Analyse mit
+ffmpeg, Schnitt, Effekte (Blitz, Wackeln, Zeitlupe), Text, Musik einlegen – alles in der
+Higgsfield-Sandbox mit ffmpeg.
+
+**Extra-Sparen:** Das letzte Bild einer Einstellung wird als Startbild der nächsten
+genommen (kostenlos herausgeschnitten). Spart Startbilder und macht die Übergänge flüssiger.
