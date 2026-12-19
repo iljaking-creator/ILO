@@ -136,3 +136,33 @@ Gerechnet mit 1,5 Versuchen pro Einstellung.
 
 Empfehlung: Folge 1 gemischt (erster Eindruck), Folgen 2 und 3 im Spar-Modus.
 Das ergibt **~850–1.050 Credits** für die ganze Saga.
+
+## 9. Tipps und Tricks: günstiger und hochwertiger
+
+### Vorbereitung (kostet 0 Credits)
+- **Pinterest-Boards anlegen:** Figuren und Frisuren, Orte (Ozean, Felsinseln,
+  Wolken), Drachen, Licht und Stimmung, Kampfposen, Kamerawinkel. Nur als
+  Inspiration nutzen, nicht fremde Bilder 1:1 als Vorlage.
+- **Alle Prompts vorher fertig schreiben.** Klare Prompts bedeuten weniger Fehlversuche.
+- **Kamerasprache in den Prompt:** low angle, over-the-shoulder, drone shot, push-in.
+
+### Günstiger
+- **Erst Bild, dann Video:** 4 Startbilder für ~4 Credits testen, nur das beste animieren.
+- **Entwurf in 480p**, final nur, was gut ist.
+- **Kurze Clips (3–5 Sek.).** Lange Clips gehen öfter schief.
+- **Ruhige Momente als Standbild** mit Zoom und Kamerawackeln im Schnitt (0 Video-Credits).
+- **Im Schnitt strecken:** Zeitlupe, Spiegeln, Ausschnitt-Zoom, Rückblick-Schnipsel.
+- **Musik aus der TikTok-Bibliothek**, Soundeffekte aus freien Bibliotheken.
+- **Kling als Hauptmodell**, Seedance nur für die 3–4 Wow-Momente.
+
+### Hochwertiger
+- **Charakterblatt** (vorne, seitlich, hinten) bei jeder Einstellung als Referenz mitgeben.
+- **Gleicher Stil-Zusatz** in jedem Prompt.
+- **Gegenlicht und goldene Stunde** sehen episch aus und verstecken kleine Fehler.
+- **Nur die besten 2–3 Sek. jedes Clips** nutzen. Gegen Ende werden KI-Clips oft unsauber.
+- **Aufprall-Effekte im Schnitt:** 2 weiße Blitz-Frames, Bildschirmwackeln, Speedlines.
+- **Sound ist die halbe Wirkung:** Bass bei Treffern, Stille vor dem großen Moment.
+- **Schnitt im Takt der Musik.**
+- **Starker Einstieg:** In den ersten 2 Sek. schon Action oder der größte Wow-Moment als Teaser.
+- **Einheitliche Farbkorrektur** über das ganze Video.
+- **Erst am Ende hochskalieren**, nie die Entwürfe.
