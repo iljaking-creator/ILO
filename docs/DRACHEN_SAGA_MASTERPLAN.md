@@ -319,3 +319,8 @@ Vorschlag zur Umsetzung (★ Empfehlung):
 | 2 | Test: Einstellung 5 (Seedrache bricht hervor, Seedance) + Einstellung 3 (Kling, 1080p) | ~38 | Stimmt die Video-Qualität? |
 | 3 | Restliche Einstellungen 1, 2, 4, 6 + Musik + Schnitt | ~60–80 | Fertige 20 Sekunden |
 | | **Summe** | **~115–135** | Abbruch nach jeder Stufe möglich |
+
+**Szenen-Referenzen (Boards 17–26):**
+| Board | Thema | Gewählt |
+| --- | --- | --- |
+| 17 | Auf dem Wasser stehen | 11 (+ 8) |
