@@ -1,0 +1,141 @@
+# Manga Folge 1 – V2: Plan für den Manga in höchster Qualität
+
+Stand 19.12.2026. Bisher wurden für V2 **keine Credits** ausgegeben. Alles auf dieser Seite wurde lokal erstellt.
+Ziel: Clip 1 (Szene A + B, 44 s) als sauberer Manga, der später 1:1 animiert wird.
+
+## 1. Methode in einem Satz
+Wie in echten Studios: **Name (Rohentwurf) → Model Sheets → Reinzeichnung Seite für Seite → Animation**.
+Jede Manga-Seite ist hochkant (9:16) und wird später als Startbild eines Anime-Studio-Renders von etwa 5,5 s genutzt.
+
+## 2. Wie viele Bilder? (die Frage „viele Bilder pro Sekunde?")
+- **Nein, keine vielen Bilder pro Sekunde.** Der Manga liefert die **Schlüsselposen** (Genga). Die 24 Bilder pro Sekunde dazwischen erzeugt die Animation.
+- Mehr Panels pro Seite bedeuten kleinere Panels, weniger Detail und ein verwirrtes Videomodell. Ideal sind 3 bis 5 Panels pro Seite.
+- **Ergebnis: 8 Seiten, 28 Panels, 44 s.** Das ist etwa ein Panel pro 1,5 s, so viel wie echte Kampf-Storyboards.
+
+## 3. Was aus den Tests übernommen wird
+Aus dem Test mit GPT Image 2.6 (Seite 1 und 4) und den Referenz-TikToks:
+1. **Extreme Kamerawinkel:** Froschperspektive auf Wasserhöhe, Vogelperspektive, Unterwasser-Blick nach oben, Verkürzung (Faust zur Kamera). Es gibt kaum mittlere Einstellungen.
+2. **Spiegelbild und Ringe:** Er steht immer AUF dem Wasser, das Spiegelbild beweist es.
+3. **Größe zeigen:** Er ist klein im Bild, der Drache riesig. Der GANZE Drachenkörper ist sichtbar.
+4. **Lichtspalt und Energie als einzige Lichtquelle**, dazu tiefe Schwarzflächen.
+5. **Negativ-Impact-Panels** (weiß auf schwarz) bei den 3 härtesten Treffern.
+6. **Panelgröße folgt der Wichtigkeit:** Splash- und randlose Panels nur für die Höhepunkte (Ausbruch, Himmelsriss, Himmelsdrache).
+7. **Ruhe vor dem Sturm:** Seite 1 ist bewusst ruhig. Danach steigert sich jede Seite.
+8. **Klare Lesereihenfolge:** zeilenweise von oben nach unten, links vor rechts. Das ist wichtig, damit die Animation die Reihenfolge versteht.
+
+## 4. Seitendrehbuch (Name)
+Die Layouts liegen in `entwuerfe/manga/name_f1/`; erzeugt werden sie mit `python3 docs/manga_name_f1.py <ordner>`.
+
+### Seite 1 – Ruhe (0,0–5,5 s)
+1. **FROSCH, Wasserhöhe** (0,0–2,5 s) [randlos]: Er geht AUF spiegelglattem Meer auf uns zu. Perfektes Spiegelbild, Lichtspalt hinter dem Kopf, Felsinseln.
+2. **DETAIL, Stiefel** (2,5–3,5 s): Die Stiefelsohle setzt auf, ein dünner Ring läuft aus. Das Wasser bleibt glatt wie Glas.
+3. **INSERT, Augen** (3,5–4,0 s): Ruhige Augen, Wind in den weißen Haaren. Kein Grinsen.
+4. **VOGEL, extrem hoch** (4,0–5,5 s): Eine winzige Figur auf endlosem Meer. Der Ring wächst, dazu Felsinseln und Schatten der Sturmwolken.
+
+### Seite 2 – Tiefe (5,5–11,0 s)
+1. **UNTERWASSER, Blick nach oben** (5,5–7,5 s): Helle Wasserdecke, seine kleine Silhouette darauf. Der Ring zittert die Lichtstrahlen hinab.
+2. **EXTREM WEIT, Meeresgrund** (7,5–9,0 s): In der Schwärze liegt der riesige zusammengerollte Drache, nur in Umrissen. Das zeigt seine Größe.
+3. **EXTREM NAH, Auge** (9,0–11,0 s): Das Drachenauge REISST auf. Die Schlitzpupille zieht sich zusammen, Sand springt, Fokuslinien.
+
+### Seite 3 – Ausbruch (11,0–16,5 s)
+1. **FROSCH, frontal** (11,0–12,5 s): Hinter ihm wölbt sich das Meer zu einer riesigen Kuppel. Er geht ruhig weiter.
+2. **NAH, Seitenblick** (12,5–13,5 s): Halbes Gesicht, das Auge rutscht zur Seite, kleines Grinsen im Mundwinkel.
+3. **WEIT, Splash-Panel** (13,5–16,5 s) [randlos]: Der GANZE Drache bricht heraus, vom Kopf bis zum Schwanz. Eine Wasserexplosion füllt alles, er steht winzig AUF dem Wasser davor.
+
+### Seite 4 – Angriff (16,5–22,0 s)
+1. **VOGEL, über dem Drachen** (16,5–18,5 s): Das aufgerissene Maul stößt von oben auf ihn herab. Er hebt die rechte Handfläche.
+2. **IMPACT (Negativ)** (18,5–19,5 s): Die Zähne treffen die Sechseck-Kuppel. Splitterlinien, weiße Linien auf Schwarz.
+3. **FROSCH, Stiefel** (19,5–21,0 s): Die Stiefel rutschen AUF dem Wasser zurück, zwei helle Furchen, Gischt.
+4. **NAH, Zähne** (21,0–22,0 s): Zusammengebissene Zähne, Schweiß, Kuppellicht im Gesicht.
+
+### Seite 5 – Bruch (22,0–27,5 s)
+1. **SEITE, weit** (22,0–23,5 s): Risse rasen über die Kuppel. Er drückt mit Schrei-Gesicht nach vorn, der Drache presst von rechts.
+2. **IMPACT (Negativ)** (23,5–24,0 s): Die Kuppel platzt in Sechseck-Splitter und einen weißen Ring.
+3. **WEIT, großes Panel** (24,0–27,5 s): Der GANZE Drache fliegt wie ein geschleudertes Seil nach rechts hinten und schlägt ins Meer. Er steht klein links AUF dem Wasser, die Hand noch vorn.
+
+### Seite 6 – Lauf (27,5–33,0 s)
+1. **KÖRPERKAMERA, hinter der Schulter** (27,5–29,0 s): Sprint übers Wasser, jeder Schritt ein Ring, Speedlines, Absprung auf die Windung.
+2. **DIAGONAL, hochkant** (29,0–31,0 s): Er rennt den gekrümmten Hals hinauf, Schuppen splittern, der Kopf dreht sich nach ihm.
+3. **FROSCH, Silhouette** (31,0–33,0 s): Sprung über den Kopf, die rechte Faust holt aus. Schwarze Silhouette vor dem Sturmhimmel.
+
+### Seite 7 – Himmelsriss (33,0–38,5 s)
+1. **VERKÜRZUNG, Faust zur Kamera** (33,0–34,5 s): Eine riesige Faust füllt das Bild. Der Drache weicht aus, zwischen Faust und Kopf ist eine Luftlücke sichtbar.
+2. **IMPACT (Negativ)** (34,5–35,0 s): Ein weißer Druckkegel nur aus dieser Faust, schräg nach oben rechts.
+3. **FROSCH vom Meer, ganze Breite** (35,0–38,5 s) [randlos]: Ein gerader diagonaler Riss durch die GESAMTE Wolkendecke. Licht strömt heraus, der Drache starrt hinauf.
+
+### Seite 8 – Ankunft (38,5–44,0 s)
+1. **SEITE, Drehung** (38,5–40,0 s): Drehtritt: Die Ferse kracht auf den Drachenkopf, Impact-Sterne, der Kopf wird nach unten geschlagen.
+2. **EXTREM WEIT** (40,0–41,5 s): Eine Wassersäule bis in die Wolken, die Ringwelle läuft an den Felsinseln vorbei.
+3. **NAH, Landung** (41,5–42,5 s): Landung auf einem Knie AUF der Wasseroberfläche. Das Knie bleibt trocken und sinkt nicht ein, Gischt regnet.
+4. **RÜCKEN, er blickt hoch** (42,5 s): Von hinten: Er hebt den Kopf zum Himmel.
+5. **FROSCH, Himmel** (42,5–44,0 s) [randlos]: Im Riss erscheint der riesige weiße geflügelte Himmelsdrache (Vierbeiner, Wolfskopf, liegend wie im Flug), die Augen glühen.
+
+## 5. Stil-Block V2 (feine Linien, GPT-Image-Qualität)
+```
+Premium Japanese shounen manga page, vertical 9:16, black and white ink only, final published quality.
+Line art: very thin, precise technical-pen lines (0.1–0.3 mm) for all details – hair strands, scale edges,
+fabric folds, water ripples – and only the outer silhouettes in a slightly thicker G-pen line.
+Clean, sharp, no sketch lines, no smudges, no blur. Tones: fine gradient screentone, delicate parallel
+hatching and cross-hatching, large solid spot blacks for depth, crisp white highlights.
+Effects drawn by hand: hairline speed lines, focus lines, splash droplets with inked outlines.
+Clean white gutters, thin black panel borders, layout read row by row top to bottom, left before right.
+NO speech bubbles, NO text, NO letters, NO sound effects, NO watermark, NO colour.
+```
+Außerdem gilt immer der Figurenblock aus `MANGA_FOLGE1.md`: Held ohne Schal und ohne Tattoo, steht immer AUF dem Wasser; Drachenkopf und Körper sind immer verbunden.
+
+## 6. Model Sheets zuerst (nötig für saubere Figuren)
+1. **Held:** Manga-Model-Sheet von vorn, seitlich, hinten und in 3/4-Ansicht, dazu 4 Gesichter (ruhig, Grinsen, Schrei, zusammengebissen).
+2. **Seedrache:** ganzer Körper in einer S-Kurve in Aktionspose, dazu Kopf im Detail und das Auge. **Kein** stehendes Sheet, das wird sonst wieder ein Werwolf.
+3. **Himmelsdrache:** Vierbeiner liegend oder fliegend, Flügel offen, Wolfskopf. Er wird direkt als Keyframe gezeichnet, nicht als Sheet.
+
+## 7. Sakkan-Prüfung pro Seite (vor jeder Freigabe)
+- Panelzahl und Lesereihenfolge wie im Name
+- kein Text, kein Schal, kein Tattoo
+- er steht AUF dem Wasser (Sohle oder Knie auf der Oberfläche, Spiegelbild)
+- der ganze Drache ist zu sehen, wo es verlangt ist; Kopf und Körper verbunden
+- Hände und Finger korrekt, keine doppelten Glieder
+- rechte und linke Hand stimmen mit dem Drehbuch überein (Schild = rechte Handfläche)
+- die Physik stimmt: Gischt geht vom Aufprall weg, Licht kommt aus der Energiequelle
+
+## 8. Kosten (erst nach einem klaren Ja)
+| Schritt | Inhalt | Credits |
+| --- | --- | --- |
+| A | 2 Model Sheets (Held, Seedrache), GPT Image 2.6 | 4 |
+| B | Testseite 1 mit Stil-Block V2 | 2 |
+| C | Seiten 2–8 (7 × 2) | 14 |
+| Puffer | etwa 4 Neuzeichnungen | 8 |
+| **Manga gesamt** | | **etwa 28** |
+| später | Animation 44 s als 480p-Entwurf (1 pro s) | 44 |
+| später | 1080p-Endfassung (2,5 pro s) | 110 |
+
+Reihenfolge, damit keine Credits verschwendet werden: A → prüfen → B → prüfen → C seitenweise.
+
+## 9. Punkte für das höchste Niveau (alle in den Prompts eingebaut)
+1. **Model Sheets als Referenz auf jeder Seite.** Held und Drache sehen dadurch auf allen 28 Panels gleich aus.
+2. **Feine Linienhierarchie:** dünne Technikstift-Linien für alle Details, nur die Umrisse etwas dicker. Das ist der GPT-Image-Look aus dem Test.
+3. **Drei Tiefenebenen in jedem weiten Panel** (Vordergrund, Aktion, Hintergrund), damit die Bilder tief wirken und nicht flach.
+4. **Blickrichtung halten:** Stehen Held und Drache seitlich im selben Panel, ist der Held links und der Drache rechts. So springt die Animation nicht hin und her (180-Grad-Regel).
+5. **Eine Lichtquelle:** nur der Wolkenspalt bzw. der Himmelsriss und seine Energie. Licht und Schatten bleiben von Panel zu Panel logisch.
+6. **Gleiche Welt:** dasselbe Meer, dieselben Felsinseln, derselbe Sturmhimmel. Die Felsinseln dienen als Größenmaßstab.
+7. **Rhythmus „ruhig – laut“:** vor jedem Treffer ein ruhiges Panel (Augen, Zähne), dann das Impact-Panel.
+8. **Übergänge:** Das letzte Panel jeder Seite führt ins erste der nächsten (Ursache → Wirkung), so werden die Renders später nahtlos.
+9. **Lesereihenfolge = Zeitreihenfolge:** zeilenweise, links vor rechts, damit das Videomodell die Abfolge richtig animiert.
+10. **Rechte und linke Hand festgelegt** (Schild und Druck mit der RECHTEN Handfläche, Schlag mit der RECHTEN Faust).
+11. **Anatomie und Physik geprüft:** fünf Finger, Gischt weg vom Aufprall, Knie trocken auf der Wasseroberfläche.
+12. **Kein Text im Bild:** Er würde in der Animation flackern und muss deshalb raus.
+
+## 10. Fehleranalyse der Prompts (vor dem Generieren, erledigt)
+| Risiko | Behebung |
+| --- | --- |
+| Held sinkt ins Wasser ein (wie auf der alten Seite 6) | In jedem Prompt steht: „boot soles or knee rest on the surface, never sinking in“. Auf Seite 8, Panel 3 zusätzlich: „knee rests dry“. |
+| Seedrache wird aufrecht oder mit Beinen gezeichnet (wie das alte Sheet) | Sheet-Prompt: „NOT standing upright, NO legs, S-curve swimming pose“ |
+| Himmelsdrache steht aufrecht wie ein Werwolf | Seite 8, Panel 5: „four-legged, body horizontal as if flying“. Er wird direkt im Panel gezeichnet, ohne eigenes Sheet. |
+| Zwei Panels sehen fast gleich aus (wie die alte Seite 2) | Jedes Panel hat eine andere Kameraart; gleiche Einstellungen folgen nie direkt aufeinander. |
+| Text oder Zahlen im Bild | „NO text, NO letters, NO numbers“ |
+| Blickrichtung erzwingt falsche Posen | Die Regel gilt nur für seitliche Panels mit beiden Figuren. |
+| Kopf ohne Körper beim Drachen | „head and whole body always connected“ |
+
+Fertige Prompts: `entwuerfe/manga/name_f1/prompts_v2.json`, erzeugt mit `python3 docs/manga_prompts_f1.py <datei>`.
+
+## 11. Offene Entscheidung
+Der Meister (Ziegenbart, Narbe über der Nase, linkes Auge blind und milchig weiß) erscheint in der Saga **nur einmal** und schaut von hinten zu. In Clip 1 ist er noch nicht eingeplant. Möglich wäre Seite 8, Panel 2: eine winzige Silhouette auf einer Felsinsel im Vordergrund. Die Entscheidung trifft der Nutzer.
