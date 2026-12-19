@@ -330,3 +330,6 @@ Vorschlag zur Umsetzung (★ Empfehlung):
 | 21 | Augen-Nahaufnahme | 2, 4, 5, 9, 12 (Siegel-Augen Nr. 2/4/5 = Augen in voller Kraft) |
 | 22 | Kuppel-Schild | 1, 2, 3, 4, 5, 8 (nicht 9) |
 | 24 | Winzig vs. riesig | 3, 4, 8, 10, 11, 12 |
+| 25 | Aufprall in Felswand | 1, 2, 3, 7, 11, 12 |
+| 26 | Drachenauge, böser Blick | 5, 8, 10 |
+| 23 | Ausweichen / Nachbild | offen |
