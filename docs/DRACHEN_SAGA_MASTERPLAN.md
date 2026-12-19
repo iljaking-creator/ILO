@@ -325,3 +325,8 @@ Vorschlag zur Umsetzung (★ Empfehlung):
 | --- | --- | --- |
 | 17 | Auf dem Wasser stehen | 11 (+ 8) |
 | 18 | Bandagen binden | 1, 2, 3, 12 (+ 5, 8) |
+| 19 | Schatten unter Wasser | 4, 5, 8, 11, 12 |
+| 20 | Seedrache bricht hervor | 3, 4, 8, 9, 12 (Endauswahl durch mich: Nr. 9 Farbe/Form, Nr. 12 Pose und Leuchten, Nr. 3 Größe) |
+| 21 | Augen-Nahaufnahme | 2, 4, 5, 9, 12 (Siegel-Augen Nr. 2/4/5 = Augen in voller Kraft) |
+| 22 | Kuppel-Schild | 1, 2, 3, 4, 5, 8 (nicht 9) |
+| 24 | Winzig vs. riesig | 3, 4, 8, 10, 11, 12 |
