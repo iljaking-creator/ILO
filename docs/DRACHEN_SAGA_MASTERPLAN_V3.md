@@ -141,3 +141,45 @@ Clip: Anime Studio, Shounen-Action, 1080×1920, 24 fps, 10 s (Job 65e5d02a). Sch
 - Haare im Clip eher goldblond statt weißblond.
 - Drache nur per Text beschrieben, weil Referenzbilder im Studio 16:9 erzwingen.
 - Lösung für die Produktion: pro Einstellung ein senkrechtes Startbild aus den Blättern (Seedream, ~1 Credit), dann Studio-Clip mit Startbild → 9:16 und volle Figurentreue.
+
+## 8. Regie-Niveau „Top-Studio“ (Demon Slayer / Jujutsu Kaisen / Solo Leveling als Messlatte, nichts kopiert)
+
+Was diese Serien von normalem TV-Anime unterscheidet, und wie wir es in jeden Prompt schreiben:
+
+1. **Gesichtsschauspiel in jeder Aktion.** Augen verengen sich, Zähne zusammengebissen, Schweißtropfen, Atemwolke. Der Blick wechselt vor jeder Bewegung (erst sehen, dann handeln).
+2. **Körper reagiert auf Kraft.** Bei jedem Block:
+   - Füße rutschen eine Spur übers Wasser.
+   - Knie federn ein, Schultern ziehen hoch.
+   - Unterarmmuskeln und Adern spannen sich.
+3. **Nachschwingen.** Haare, Schärpe, Hosenbeine, Bandagen-Enden, Barthaare und Flossen bewegen sich nach jeder Bewegung weiter.
+4. **Timing:**
+   - Ausholen (Antizipation) → blitzschneller Schlag → 2–3 Frames Treffer-Stopp → Nachwirkung.
+   - Langsam-Schnell-Kontraste statt gleichmäßiger Bewegung.
+5. **Effekt-Animation:**
+   - Wasser als gezeichnete Formen mit Tuschekontur, Gischt in Schichten (große Tropfen vorne, feiner Nebel hinten).
+   - Energie mit hellem Kern, farbigem Rand und dunkler Außenlinie.
+   - Funken und Lichtpartikel.
+6. **Kamera wie im Kino:**
+   - Kreisfahrt um den Kämpfer, Schuss aus Froschperspektive.
+   - Starke Verkürzung (Faust/Fuß kommt in die Linse), Kamera am Körper beim Sprint.
+   - Dolly-Zoom beim Schreck-Moment.
+7. **Compositing:** Leuchten nur auf Energie und Sonne, Kantenlicht an allen Figuren, Lichtstrahlen, Bildwackeln, schwarz-weiße Tusche-Trefferframes.
+8. **Haare:** reines Weiß mit hauchzartem Blondschimmer, ausdrücklich **nicht golden**.
+
+## 9. Folge 1 „Das Erwachen“ – Produktion V3 (Entwurf 480p)
+
+4 Clips à 10 s (Anime Studio, Shounen-Action, 24 fps), je ein Hochformat-Startbild aus den Blättern (Seedream 5.5, 2K).
+Schnitt-Ziel ~35 s: kalter Einstieg mit 0,8 s „Himmel spaltet sich“ aus Clip 3.
+
+| Clip | Inhalt | Ende → Anschluss |
+| --- | --- | --- |
+| 1 Erwachen | Er läuft auf dem Wasser auf die Kamera zu, Haare im Wind → Schritt (Ring) → Silhouette von unten, Zittern in den Lichtstrahlen → Barthaar zuckt → Auge reißt auf → Meer wölbt sich hinter ihm, er hebt nur die Augen, Mundwinkel zuckt | Drache steigt hinter ihm |
+| 2 Schild | Kiefer stürzen herab → er dreht sich, Handfläche hoch, Sechseck-Kuppel → Einschlag: Füße rutschen, Zähne zusammengebissen, Kuppel bekommt Risse → er drückt, Kuppel sprengt nach außen und schleudert den Kopf zurück → Atemstoß, Kampfstellung | Drache zieht sich zurück |
+| 3 Fehlschlag | Schwanzhieb → er lehnt sich zurück, Schwanz streift an seiner Nase vorbei → Sprint über das Wasser den Drachenkörper hinauf → Sprung, Faust → Drache weicht aus, Faust verfehlt → Druckwelle spaltet die Wolken bis zum Horizont → Drache erstarrt, er schaut überrascht auf seine Faust | er hängt in der Luft vor dem gespaltenen Himmel |
+| 4 Niederschlag + Cliffhanger | Axtkick auf den Drachenkopf, Tusche-Treffer → Drache kracht ins Meer, Wassersäule → er landet stehend auf dem Wasser im Gischtregen → riesiger Schatten zieht über ihn → im Himmelsspalt der Himmelsdrache, Brüllen erschüttert das Wasser → seine Augen verengen sich | Schwarz |
+
+**Kosten:**
+- Himmelsdrache-Blatt: 1,75
+- 4 Startbilder 2K: 6
+- 4 × 10 s Entwurf 480p: 40
+- **Summe ~47,75** (Freigabe 52)
