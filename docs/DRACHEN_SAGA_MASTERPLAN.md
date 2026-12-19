@@ -288,3 +288,34 @@ Vorschlag zur Umsetzung (★ Empfehlung):
     (Suche kostenlos, z. B. „Roars Dragon“ vorhanden; Download nur nach Freigabe).
   - Musik: eigene Musik (~9 Credits/Min., überall nutzbar) oder TikTok-Bibliothek (0 Credits, nur TikTok).
 - **Meister:** Aussehen wird später entschieden, vorher kommen Pinterest-Inspirationen.
+
+## 15. Weitere Entscheidungen (Stand 19.12.2026)
+
+- **Ort und Tageszeit:** goldene Stunde, türkises Meer, grüne Felsinseln (Board 5 Nr. 4).
+- **Himmelsspalt:** Linie quer über den Himmel, danach rundes Licht-Loch (Lugia-Ablauf).
+- **Musik:** eigene Musik (~9 Credits pro Folge, überall nutzbar).
+
+**Meister** = Kombination Board 9 Nr. 1, 3, 5, 6, 8, 10, 12 (silbergrau) + Board 10 Nr. 6, 7, 10 (+ 11):
+- ca. 55–60 Jahre, lange silbergraue Mähne locker gebunden, kurzer bis mittlerer Silberbart,
+  Falten und Narben, kräftiger Körper trotz Alter (Nr. 1).
+- Dunkelgrüner Kimono mit Haori und Fellkragen (Nr. 6 + Nr. 3).
+- Ruhige, goldene Aura: Lichtkranz hinter ihm (Nr. 6/10), bei Bedarf erhobener Finger mit Licht (Nr. 7).
+
+**Effekt-Referenzen (Auswahl):**
+| Board | Thema | Gewählt |
+| --- | --- | --- |
+| 11 | Schlag spaltet Himmel | 1, 2, 3, 5, 7, 8, 9, 10, 11, 12 |
+| 12 | Licht-Loch | 1, 2, 4, 6, 10, 12 (Endauswahl durch mich: Strudel Nr. 4 + goldenes Licht Nr. 10) |
+| 13 | Türkise Wind-Aura | 1, 4, 7, 8, 10 |
+| 14 | Volle Kraft | 2, 4, 5, 6, 7, 10, 11, 12 |
+| 15 | Wasserfontäne | 1, 3, 4, 5, 6, 8, 9, 10 |
+| 16 | Drachen-Schwarm | 1, 2, 3, 10 |
+
+## 16. Erste 20 Sekunden in 3 Stufen (jede Stufe braucht ein eigenes Ja)
+
+| Stufe | Inhalt | Credits | Danach prüfst du |
+| --- | --- | --- | --- |
+| 1 | Charakterblätter Schüler, Meister, Seedrache (je 2) + 6 Startbilder (je 2) | ~18 | Sehen Figuren und Bilder richtig aus? |
+| 2 | Test: Einstellung 5 (Seedrache bricht hervor, Seedance) + Einstellung 3 (Kling, 1080p) | ~38 | Stimmt die Video-Qualität? |
+| 3 | Restliche Einstellungen 1, 2, 4, 6 + Musik + Schnitt | ~60–80 | Fertige 20 Sekunden |
+| | **Summe** | **~115–135** | Abbruch nach jeder Stufe möglich |
