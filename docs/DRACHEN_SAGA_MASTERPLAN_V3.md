@@ -217,3 +217,63 @@ Schnitt-Ziel ~35 s: kalter Einstieg mit 0,8 s „Himmel spaltet sich“ aus Clip
 - Ausweichen (Clip 3): Gischt um die Hüfte ist uneindeutig → im Schnitt gekürzt.
 - Himmelsspalt: senkrechter Lichtstrahl, in Clip 4 schräg → Winkel uneinheitlich.
 - Musik ist ein Platzhalter (22-s-Stück, zweimal gelegt).
+
+## 11. Fehleranalyse Folge-1-Entwurf (Bild für Bild, 0 Credits)
+
+| # | Fehler | Wo | Warum es stört |
+| --- | --- | --- | --- |
+| E1 | Schlag „verfehlt“ nicht sichtbar. Er springt vom Drachenkopf, die Faust geht nur daneben vorbei; der Drache weicht nicht aus. | Clip 3, 4,5–7,5 s | unklar, kindlich |
+| E2 | Himmelsspalt ist ein senkrechter Lichtstrahl, der **aus dem Meer** neben dem Drachen aufsteigt, nicht aus seiner Faust. Er selbst ist nur ein Punkt. | Clip 3 Ende + Einstieg | unlogisch |
+| E3 | Spalt senkrecht in Clip 3, schräg in Clip 4. | 3 → 4 | Anschlussfehler |
+| E4 | Lücke in der Kombo: nach dem Fehlschlag Großaufnahme „schaut auf Faust“, dann plötzlich hoch über dem Drachen in Tritt-Pose. | 3 → 4 | Lücke statt Kombo |
+| E5 | Drache fliegt nach der Kuppel-Explosion winzig wie ein Vogel in den Himmel; in Clip 3 ist er wieder zusammengerollt im Meer. | 2 → 3 | unlogisch |
+| E6 | Ausbruch des Drachen fehlt: Clip 1 endet mit Wasserkuppel, Clip 2 beginnt mit Drache schon über ihm. | 1 → 2 | Lücke |
+| E7 | Hautton wechselt (hell → dunkel gebräunt), Himmel wechselt (Gold / tiefblau / Gewitterwolken). | Clips 2–4 | Anschluss |
+| E8 | „Kinder-Look“: flache Schattierung, einfache Linien, viele Totalen mit winzigen Figuren, gleichmäßige Bewegung ohne Schlüsselposen | ganzer Entwurf | billig |
+| E9 | Ausweichen: Gischt um die Hüfte, er wirkt halb im Wasser. | Clip 3, 1,7 s | Physik |
+| E10 | Himmelsdrachen-Blatt misslungen (Wolfsmensch). | Blatt | Design |
+| E11 | Musik ist Platzhalter, Geräusche generisch. | Ton | Qualität |
+
+## 12. Fehlerbehebung – neue Methode „Manga → Anime“
+
+1. **Manga-Schlüsselbilder statt Textbeschreibung.**
+   - Jede Aktion bekommt ein gezeichnetes **Start- UND Endbild** (Anime Studio: `start_image` + `end_image`). Das Modell animiert nur noch die Bewegung dazwischen → keine unlogischen Sprünge, keine Lücken (behebt E1–E6, E9).
+   - Look der Schlüsselbilder: hochwertige Manga-Zeichnung, die zum Anime wird:
+     - kräftige schwarze Tusche, Kreuzschraffur, Rasterton-Schatten
+     - fein detaillierte Linien, starkes Hell-Dunkel
+     - Tusche-Speedlines
+2. **Kurze Clips pro Aktion (3–5 s)** statt 10-s-Clips mit 6 Einstellungen. Ein Clip = eine klare Bewegung mit Ausholen → Schlag → Treffer-Stopp → Nachwirkung.
+3. **Stil-Vorlage neu testen:** „Düsteres Sakuga“ vs. „Schraffierte Posen-Oper“ (Manga-Schraffur), gleiche Schlüsselbilder → du wählst.
+4. **Kombo neu (eine durchgehende Bewegung, Drache immer rechts, Spalt immer diagonal von unten links nach oben rechts):**
+
+   | Schritt | Bild |
+   | --- | --- |
+   | K1 | Er in der Luft links neben dem Drachenkopf, Faust weit zurückgezogen, Blick brennt. |
+   | K2 | Faust voll gestreckt; der Drache hat den Kopf im letzten Moment weggedreht (Lücke sichtbar). Aus der Faust schießt eine kegelförmige Druckwelle schräg nach oben rechts. |
+   | Spalt | Froschperspektive: die Druckwelle reißt die Wolkendecke in einer langen, geraden Diagonale auf, goldenes Licht flutet herein. Er klein vor dem Riss, aber klar erkennbar. |
+   | K3 | Mit dem Schwung des Fehlschlags dreht er sich in der Luft (Drehung sichtbar). |
+   | K4 | Drehkick: Ferse trifft den Drachenkopf seitlich, Tusche-Treffer, Kopf knickt weg. |
+   | K5 | Drache kracht ins Meer, Wassersäule; er landet auf dem Wasser. |
+5. **Anschluss-Bibel (gilt für jedes Bild):**
+   - Licht: goldene Stunde, Sonne tief links hinter den Felsen, dieselbe Wolkendecke.
+   - Hautton: helles, warmes Beige.
+   - Haare: reines Weiß.
+   - Drache immer rechts, Wind von links.
+   - Nach dem Spalt bleibt der diagonale Riss im Himmel sichtbar.
+6. **Kamera-Regel:** Aktion immer nah oder halbnah. Totale nur für Größe (Spalt, Wassersäule), dann muss die Figur klar erkennbar sein.
+7. **Kuppel-Explosion (E5):** Drachenkopf wird zurück **ins Meer** geschleudert und taucht wieder auf (kein Wegfliegen).
+8. **Ausbruch (E6):** eigenes Schlüsselbild „Drache bricht hinter ihm aus dem Meer“.
+9. **Himmelsdrache (E10):** neues Blatt, vierbeiniger Drachenkörper mit Federkleid und Flügeln, Wolfskopf, kein aufrechter Stand.
+10. **Ton (E11):**
+    - eigene Musik 40 s
+    - Epidemic-Effekte: Einschlag, Brüllen, Wasser, Wind, Whoosh
+
+## 13. Checkliste vor jedem Start (Pflicht)
+
+- [ ] Start- und Endbild jedes Clips: Pose, Seite (links/rechts), Blickrichtung, Hände, Licht, Himmel, Hautton, Haare
+- [ ] Endbild Clip N = logisch passend zum Startbild Clip N+1
+- [ ] Physik: steht/läuft/landet AUF dem Wasser, nie im Wasser
+- [ ] Jede Ursache sichtbar vor der Wirkung (Schlag → Druckwelle → Spalt)
+- [ ] Keine Figur winzig in einer Aktions-Einstellung
+- [ ] Nur ein Lichtereignis pro Einstellung, keine Zeitsprünge beim Himmel
+- [ ] Kosten nachgerechnet, Freigabe vorhanden
