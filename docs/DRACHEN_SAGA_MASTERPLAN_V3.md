@@ -376,3 +376,23 @@ Schlüsselbilder: Seedream 5.5, 2K, Manga-Look-Block.
 5. Videos
 6. Prüfung
 7. Schnitt + Compositing
+
+## 17. Folge 1 V4 – Ergebnis (480p-Entwurf)
+
+**Kosten:** 74,75 Credits (Plan 73,25 + 1,5 für Neuzeichnung S14). Kontostand 838,62 → **763,87**.
+
+**Keyframes** (`entwuerfe/startbilder/f1_v4/`): 11 Start-Keys + 7 End-Keys + S14-Fix + S15, alle Seedream 5.5 2K, Look-Block aus Handbuch.
+End-Keys wurden aus dem Start-Key als Referenz gezeichnet („gleiche Kamera, nur Pose ändert sich") → keine Sprünge mehr (L1 gelöst).
+
+**Sakkan-Befunde:**
+- S14 (1. Version): Himmelsriss sah aus wie Blitz, der ins Meer schlägt → neu gezeichnet.
+- Himmelsdrachen-Sheet (Anime Cast, hatched) **wieder aufrecht** wie Werwolf → das Cast-Sheet-Format erzwingt Stehpose. Lösung: S15 direkt als Keyframe, Sheet nur für Kopf/Fell → Vierbeiner fliegt korrekt. Regel: Kreaturen-Sheets NICHT über Anime Cast, sondern Seedream-Keyframe in Aktionspose.
+- S6: er hebt die linke Hand statt rechts – für den Schild egal, E6 hält dieselbe Hand.
+
+**Video-Jobs (Anime Studio, hatched, 24 fps, 480p):**
+V1 57711374 · V3 7bf4d459 · V4 71936c72 · V5 ab0991a0 · V6 7043309c · V8 6272b827 · V9 6520b6f3 · V10 d4ce11c5 · V11 7093f043 · V12 574d324c · V13 543cb8f1 · V14 509f73e2 · V15 1f415bc1
+
+**Schnitt** (`docs/folge1_v4_schnitt.sh`): 23 Segmente, 4 Impact-Frames (2 Frames Negativ/s-w bei Schild, Kuppel-Bruch, Schlag, Tritt), Shake nach jedem Treffer, Crisp-Grade, Platzhalter-Musik.
+**KPIs:** 37,9 s · Ø-Shot 1,15 s · Motion 11,37 · Fast 25,5 % (Lugia-Referenz: 1,14 s / 8,93 / 18 %).
+
+**Offene Punkte für Finale:** echte Musik + gezielte SFX, Körperwurf in V8 könnte noch weiter fliegen, Master-Auftritt fehlt noch (Folge 2/3), 1080p-Finalisierung per draft_job_id (2,5 Cr/s).
