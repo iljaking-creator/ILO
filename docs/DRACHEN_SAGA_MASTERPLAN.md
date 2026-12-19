@@ -497,3 +497,36 @@ Startbild = bisheriges 6-V2. **Endbild:** dasselbe Bild, nur `his eye looks shar
 | ★ 1 | Blatt ohne Tattoo (2) + Startbilder 2, 3, 4a, 4b, 5 je 2 (10) + Endbild 6 (2) + Videos 2, 3, 4a, 4b, 6 Kling (42,5) + 5 Seedance (28) + Musik 25 s (~3,6) | ~88 |
 | 2 | wie 1, aber Einstellung 5 und 6 bleiben (Tattoo von hinten in 5 klein sichtbar) | ~49 |
 | 3 | nur Wasserlaufen: Blatt (2) + Startbilder 2, 4a, 4b (6) + Videos (25) + Musik (~3,6); Tattoo bleibt in 3 und 5 | ~37 |
+
+## 21. Analyse: Unser Test vs. TikTok-Referenzen (gemessen 19.12.2026)
+
+| Messwert | Lugia (b) | Gogeta (c) | Unser Test |
+| --- | --- | --- | --- |
+| Ø Einstellungslänge | **1,1 s** | 2,8 s | 3,7 s |
+| Bewegung (Ø Bildänderung) | **8,9** | 8,1 | 3,8 |
+| Anteil sehr schneller Bilder | **18 %** | 17 % | 3 % |
+| Effekt-Momente (Feuer, Energie, Licht, Impact-Frames) | sehr viele | viele | fast keine |
+| Action ab Sekunde | ~1 | ~1 | **15** |
+
+**Die 7 Unterschiede:**
+1. Hook: Referenzen starten mit Action, wir mit 15 s Ruhe.
+2. Schnitt: 3× langsamer als Lugia.
+3. Bewegung: weniger als halb so viel, 6× weniger schnelle Momente.
+4. Effekte tragen das Epische (Energie, Feuer, Licht, Explosion, Schwarz-Weiß-Impact-Frames) – bei uns fehlen sie.
+5. Look: Referenzen = dunkles, dramatisches Kino-Licht mit Glühen. Unser Test = helles, flaches TV-Anime-Licht.
+6. Nachbearbeitung: Referenzen haben Flash-Frames, Shake, Speed-Ramps, Zoom-Punches, Glow, Farbkorrektur. Wir: nur harte Schnitte.
+7. Ton: Referenzen haben auf jeden Treffer einen Sound. Wir: fast nur Musik.
+
+**Optimierungsplan:**
+1. Hook in den ersten 1–2 Sekunden (Drachenauge öffnet sich / Ausbruch als Vorschau).
+2. Ruhige Teile max. 1,5–2 s, Action 0,5–1,5 s. Aus jedem generierten Clip 2–3 Schnitte gewinnen (spart Credits).
+3. Jede Einstellung = Kamerabewegung + Figurbewegung + Effektbewegung. Action nur mit Seedance.
+4. Effekt-Einstellungen ohne Figuren (Aura-Explosion, Schallwelle, Wasser-Explosion, Licht) als Wow-Momente.
+5. Neuer Look: `theatrical anime film, dramatic volumetric lighting, strong glow and bloom, deep shadows, high contrast, rich saturated colors, painterly backgrounds` statt flachem TV-Anime.
+6. Schnitt-Effekte in ffmpeg (0 Credits): Flash-Frames, invertierte Impact-Frames, Screen-Shake, Speed-Ramps, Zoom-Punches, Glow, Körnung, Farbkorrektur, Schnitte auf den Beat.
+7. Sound-Design: Treffer, Whoosh, Wasser, Drachenschrei auf jeden Schnitt + Musik mit Drop.
+8. Schwere Animationen vermeiden: Drache bemerkt die Schritte (Auge öffnet sich, schaut hoch) → harter Schnitt → Ausbruch. Kein Hochschwimmen.
+
+**Meister-Änderung (Wunsch 19.12.2026):** nur noch Ziegenbart (kein Vollbart), Narbe über der Nase bleibt (Wangennarbe weg),
+dazu ein einzigartiges Gesichtsmerkmal (Optionen: goldenes Mal auf der Stirn, das in seiner Szene leuchtet ★ / ein milchig-weißes
+blindes Auge / lange weiße hängende Augenbrauen).
