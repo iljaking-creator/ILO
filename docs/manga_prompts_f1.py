@@ -13,6 +13,7 @@ STYLE = (
     "hierarchy. Clean and sharp, no sketch lines, no smudges, no blur, no grey airbrush. Tones: fine gradient screentone, "
     "delicate parallel hatching and cross-hatching, large solid spot blacks for depth, crisp white highlights. "
     "Effects drawn by hand: hairline speed lines, focus lines, splash droplets with inked outlines. "
+    "Match the ink line quality and screentone technique of image 3 exactly (style reference only - do not copy its layout or content). "
     "Every wide panel has three depth layers: foreground element, the action in the midground, background. "
     "Clean white gutters, thin black panel borders. NO speech bubbles, NO text, NO letters, NO numbers, "
     "NO sound-effect lettering, NO watermark, NO colour."

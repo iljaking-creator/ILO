@@ -101,8 +101,8 @@ Außerdem gilt immer der Figurenblock aus `MANGA_FOLGE1.md`: Held ohne Schal und
 | Schritt | Inhalt | Credits |
 | --- | --- | --- |
 | A | 2 Model Sheets (Held, Seedrache), GPT Image 2.6 | 4 |
-| B | Testseite 1 mit Stil-Block V2 | 2 |
-| C | Seiten 2–8 (7 × 2) | 14 |
+| B | Testseite 5 (schwerste Seite: Held + ganzer Drache + Kuppel + Impact) | 2 |
+| C | übrige Seiten 1–4, 6–8 (7 × 2) | 14 |
 | Puffer | etwa 4 Neuzeichnungen | 8 |
 | **Manga gesamt** | | **etwa 28** |
 | später | Animation 44 s als 480p-Entwurf (1 pro s) | 44 |
@@ -137,5 +137,18 @@ Reihenfolge, damit keine Credits verschwendet werden: A → prüfen → B → pr
 
 Fertige Prompts: `entwuerfe/manga/name_f1/prompts_v2.json`, erzeugt mit `python3 docs/manga_prompts_f1.py <datei>`.
 
-## 11. Offene Entscheidung
-Der Meister (Ziegenbart, Narbe über der Nase, linkes Auge blind und milchig weiß) erscheint in der Saga **nur einmal** und schaut von hinten zu. In Clip 1 ist er noch nicht eingeplant. Möglich wäre Seite 8, Panel 2: eine winzige Silhouette auf einer Felsinsel im Vordergrund. Die Entscheidung trifft der Nutzer.
+## 11. Entscheidungen (vom Nutzer an mich übergeben, 19.12.2026)
+1. **Der Meister bleibt in Folge 2** („Der Schwarm“), wie im Masterplan V3 vorgesehen. Er erscheint in der ganzen Saga nur einmal, deshalb wird sein Auftritt nicht in Clip 1 verbraucht.
+2. **Testseite ist Seite 5 statt Seite 1.** Seite 1 hat der Test schon bewiesen. Seite 5 ist die schwerste (Held, ganzer Drache, Kuppel, Impact, Blickrichtung). Klappt sie, klappen auch die anderen.
+3. **Stil-Referenz:** Die GPT-Testseite 1 (Job 96229980) wird bei jeder Seite als Bild 3 mitgegeben, damit Linien und Raster auf allen 8 Seiten gleich aussehen. Bild 1 ist das Held-Sheet, Bild 2 das Seedrachen-Sheet.
+4. **Keine lokalen Probeseiten aus alten Keyframes:** Für 18 der 28 Panels gibt es keine passenden alten Bilder (Meeresgrund, Vogelperspektive, Faust-Verkürzung …). Die Vorschau würde täuschen. Der Rohentwurf ist die bessere Vorschau.
+5. **Die alten 6 Seiten (lokal V2)** bleiben ein Archiv. Ihre 3 Fehler werden nicht mehr behoben, weil der neue 8-Seiten-Plan sie ersetzt.
+
+## 12. Schon jetzt für die Animation mitgeplant
+- **Farbplan:** Der Manga ist schwarz-weiß, der Anime wird farbig. Palette „storm“ in der Abenddämmerung: kühles Türkis für Meer und Schatten, warmes Orange und Gold nur aus Wolkenspalt, Kuppel und Himmelsriss (Komplementärkontrast aus der Referenzanalyse). Etwa 55 % des Bildes sind dunkel.
+- **Takt:** Die Treffer liegen bei 18,5 s, 23,5 s, 34,5 s und 38,5 s. Bei der Musikwahl werden diese Treffer auf Beats gelegt (Schnitt auf den Takt, Punkt 8 der Referenzanalyse).
+- **Panel = Einstellung:** Jedes Panel wird in der Animation zu einer bildfüllenden Einstellung. Die Hauptaktion liegt deshalb in der Panelmitte (sichere Zone für 9:16).
+- **Übergang Seite zu Seite:** Das letzte Panel einer Seite ist das erste Bild des nächsten Renders, so entstehen keine Brüche.
+
+## 13. Startfreigabe
+Die Vorbereitung ist abgeschlossen. Der Start geschieht nur mit einem klaren Ja und Betrag, zuerst **Schritt A: 2 Sheets für 4 Credits**.
