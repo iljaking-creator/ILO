@@ -332,4 +332,4 @@ Vorschlag zur Umsetzung (★ Empfehlung):
 | 24 | Winzig vs. riesig | 3, 4, 8, 10, 11, 12 |
 | 25 | Aufprall in Felswand | 1, 2, 3, 7, 11, 12 |
 | 26 | Drachenauge, böser Blick | 5, 8, 10 |
-| 23 | Ausweichen / Nachbild | offen |
+| 23 | Ausweichen / Nachbild | 1, 2, 4, 7, 9, 10, 12 |
