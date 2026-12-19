@@ -1,15 +1,17 @@
 # Drachen-Saga – Masterplan (3 Folgen)
 
 Eigene Figuren, Anime-Kampfstil, TikTok-Format 9:16.
-Held: Name noch offen (Vorschläge: **Koto**, **Senni**). Rolle: die Mitte und die
-Gerechtigkeit zwischen Meer und Himmel.
+Hauptfigur: **der Schüler** (Name offen, Vorschläge: **Koto**, **Senni**). Er hat gerade sein
+Upgrade erreicht und testet, wie stark er geworden ist. Sein **Meister** hat ihn zu den
+Drachen gebracht und ist nur in **einer** Szene zu sehen. Rolle des Schülers am Ende:
+die Mitte und die Gerechtigkeit zwischen Meer und Himmel.
 
 ## 1. Stilvorgaben (gilt für jeden Prompt)
 
 - **Look:** High-end cinematic anime film, saubere Linien, dramatisches Gegenlicht,
   epische Wolken, glänzendes Wasser, viele Partikel und Speedlines bei Treffern.
 - **Farben:** Meer = Türkis/Dunkelblau, Himmel = Weiß/Silber/Hellgold.
-  Aura des Helden = **beide Farben** (Symbol für Balance).
+  Aura des Schülers = **türkise Wind-Aura**. Aura des Meisters = **gold-weiß**.
 - **Ort:** Offener Ozean, kleine Felsinseln und steile Felsen, die aus dem Wasser ragen.
 - **Format:** 9:16, 24 fps, 1080p final.
 - **Ton:** Epische Orchester/Trailer-Musik, Wasser, Wind, Aufprall-Bässe, Drachenschreie.
@@ -20,7 +22,8 @@ Gerechtigkeit zwischen Meer und Himmel.
 
 | Figur | Beschreibung |
 | --- | --- |
-| **Held** | 18–25 Jahre, Haare nach oben gestylt, blond oder weiß. Kampfkünstler (Konzept folgt später). Kämpft ohne Waffen, nur Fäuste und Tritte. Kann einen runden Schutzschild (Kuppel) erzeugen. |
+| **Schüler (Hauptfigur)** | Basis: Entwurf `held_konzept_3` (Stirnband, weißes ärmelloses Oberteil, graue Hakama-Hose, Armbandagen, türkise Wind-Aura). 18–25 Jahre. **Haare werden geändert**, damit er nicht wie eine bekannte Anime-Figur wirkt. Kämpft ohne Waffen, nur Fäuste und Tritte. Kann einen runden Schutzschild (Kuppel) erzeugen. |
+| **Meister** | Basis: Entwurf `held_konzept_2` (lange weiße Haare im Zopf, Narbe, dunkelgrüne offene Jacke, gold-weiße Aura). Nur in einer Szene zu sehen. |
 | **Seedrache** | Riesiger Leviathan, Schlangenkörper, Türkis/Dunkelblau, Flossen statt Flügel, leuchtende Kiemen und Augen. |
 | **Himmelsdrache** | Weiß-silbern, große Federflügel, Wolkenmähne, goldene Augen, gewaltiger Schrei. |
 | **Kleine Himmelsdrachen** | Kleinere Version des Himmelsdrachen. Wirken wie 10–20 Stück, pro Einstellung aber nur 1–5 zu sehen (siehe Regeln). |
@@ -47,15 +50,15 @@ Gerechtigkeit zwischen Meer und Himmel.
 
 | # | Sek. | Einstellung | Prompt (Englisch) |
 | --- | --- | --- | --- |
-| 1 | 4 | Totale: Ozean im Morgengrauen, Felsinseln, Held winzig auf dem Wasser | Aerial drone shot over an endless calm ocean at dawn, small rocky islets, a lone martial artist standing on the water, slow push-in |
-| 2 | 4 | Nah: Hände binden Bandagen, Haare im Wind | Close-up of hands tightening white hand wraps, spiky hair moving in the sea wind, soft morning light |
-| 3 | 4 | Trainingsstellung von hinten, Wellenringe | Back view, the hero slides into a martial arts stance, ripples spreading from his feet |
+| 1 | 4 | Totale: Ozean im Morgengrauen, zwei Figuren auf einer Felsinsel (der Meister hat ihn hergebracht) | Aerial drone shot over an endless ocean at dawn, small rocky islets, two martial artists standing on a rock island, slow push-in |
+| 2 | 4 | **Einzige Meister-Szene:** Meister mit verschränkten Armen im Vordergrund auf dem Felsen, sieht von hinten zu, wie der Schüler aufs Wasser tritt. Text: „Zeig mir, wie stark du geworden bist.“ | Over-the-shoulder from behind the white-haired master with crossed arms on a rock, faint golden aura, watching his student step onto the ocean water |
+| 3 | 4 | Schüler bindet die Bandagen, geht in Trainingsstellung, Wellenringe | The student tightens his hand wraps and slides into a martial arts stance on the water, ripples spreading from his feet |
 | 4 | 3 | Unter Wasser: riesiger Schatten steigt auf | Underwater shot looking up at the hero's feet, a colossal serpentine shadow rising fast from the deep |
 | 5 | 4 | ★ Seedrache bricht hinter ihm hervor, Maul offen | The sea dragon explodes out of the ocean behind the hero, jaws wide open, massive spray, low angle |
 | 6 | 2 | Extreme Nahaufnahme: Augen zucken zur Seite | Extreme close-up, the hero's eyes flick sideways, dragon reflected in his pupils |
 | 7 | 4 | ★ Kuppel-Schild, Zähne prallen ab | A glowing circular dome shield snaps up around the hero, the dragon's teeth slam into it, sparks and shockwave rings |
 | 8 | 3 | Drache beißt durch ein Nachbild | The dragon bites through a fading afterimage, the hero is gone, water collapses |
-| 9 | 3 | Held hoch am Himmel, Aura flammt auf (von unten) | Low angle, the hero hovers high in the sky, dual turquoise and white-gold aura flaring |
+| 9 | 3 | **Upgrade-Moment:** Schüler hoch am Himmel, türkise Wind-Aura flammt zum ersten Mal voll auf | Low angle, the student hovers high in the sky, his turquoise wind aura flaring to full power for the first time |
 | 10 | 4 | Luftkampf in der Totale: Drache schnellt hoch, Held springt über ihn | Wide shot, the sea dragon lunges upward, the hero flips over its head, silhouettes against bright clouds |
 | 11 | 3 | Faust im Vordergrund verfehlt knapp, Aufprall-Blitz | Over-the-shoulder, the hero's punch misses the dragon by inches, impact flash, speed lines |
 | 12 | 4 | ★ Der halbe Himmel spaltet sich (ohne Figuren) | A massive shockwave tears the clouds apart in a straight line across half the sky, light pouring through |
@@ -101,7 +104,7 @@ Text am Ende: „Fortsetzung folgt…“
 | 4 | 5 | ★ Die beiden Drachen kämpfen gegeneinander (ohne Held) | Wide shot, the sea dragon and the sky dragon clash above the ocean, water and lightning |
 | 5 | 3 | Held landet zwischen ihnen (Totale) | Wide shot, the hero lands on the water exactly between the two dragons |
 | 6 | 3 | Er hebt beide Hände | The hero raises both open hands toward the dragons |
-| 7 | 5 | ★ 70 % seiner Macht: zweifarbige Aura-Säule, Meer und Wolken beben | A towering pillar of turquoise and white-gold aura erupts from the hero, the ocean and clouds tremble |
+| 7 | 5 | ★ 70 % seiner Macht: türkise Wind-Aura-Säule, Meer und Wolken beben | A towering pillar of turquoise wind aura erupts from the student, the ocean and clouds tremble |
 | 8 | 3 | Beide Drachen erstarren | Both dragons freeze, eyes widening |
 | 9 | 4 | Beide senken die Köpfe und weichen zurück | Both dragons lower their heads and back away slowly |
 | 10 | 4 | Die Sonne bricht durch (ohne Figuren) | The sun breaks through the clouds, golden light spreading across the ocean |
@@ -111,8 +114,8 @@ Text am Ende: „Fortsetzung folgt…“
 
 ## 7. Produktionsablauf
 
-1. Konzept des Helden auswählen und Namen festlegen.
-2. Charakterblätter für Held, Seedrache und Himmelsdrache (einmalig).
+1. Haare des Schülers anpassen, Namen festlegen.
+2. Charakterblätter für Schüler, Meister, Seedrache und Himmelsdrache (einmalig).
 3. Pro Einstellung ein Startbild mit den Charakterblättern als Referenz.
 4. Jede Einstellung als 480p-Entwurf, gute Entwürfe final rendern.
 5. Musik (TikTok-Bibliothek), Sound und Schnitt, Text-Einblendungen.
