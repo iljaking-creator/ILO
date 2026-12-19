@@ -1,0 +1,111 @@
+# Drachen-Saga – Masterplan V3 (Bildqualität & echter Anime-Look)
+
+Stand: 19.12.2026 · ersetzt V2 bei Stil, Modell, Länge und Schnitt. Story, Figuren und Kostenregel bleiben.
+Regel: Credits nur nach klarem Ja. Kontostand vor V3: 938,12.
+
+---
+
+## 1. Diagnose – warum es „billig“ und „schwammig“ aussieht (gemessen)
+
+| Merkmal | Referenz (Lugia) | Unser Flash-Test | Ursache |
+| --- | --- | --- | --- |
+| Kantenschärfe (Detail, 720 px breit) | 10,6 – 27,0 | 1,8 – 4,8 | 3–6× weniger Linien/Detail |
+| Licht | in jedem Bild eine starke Lichtquelle (Feuer, Sonne, Energie) | viele dunkle, einfarbige Türkis-Bilder | falsches Farbdrehbuch (Unterwasser/Nacht) |
+| Kontrast | tiefes Schwarz + fast weiße Lichter | grau-matschige Mitteltöne | Licht + mein Grading |
+| Zeichnung | klare Tuschelinien, harte Cel-Schatten | weich gemalt, „KI-Anime“ | Allzweck-Videomodell (Flash = billigste Stufe), 720p |
+| Nachbearbeitung | – | Weichzeichner-Glow + Filmkorn + Vignette | **mein eigener Fehler**: macht alles zusätzlich matschig |
+
+Beweis A/B (kostenlos, gleicher Rohframe): alter Filter vs. neuer klarer Filter → +22 % Helligkeit, +23 % Kontrast, sichtbar schärfer.
+Datei: `entwuerfe/startbilder/v3_ab_filter.jpg`.
+
+Ehrlich: Die Referenzen sind echte, von Studios gezeichnete Kinofilm-Szenen. KI kommt nah heran, wenn wir ein **echtes Anime-Werkzeug** nehmen statt eines Allzweck-Videomodells.
+
+## 2. Die 6 Hebel für echten Anime-Look
+
+1. **Higgsfield Anime Studio** (`animation_studio_video`) statt Seedance Flash
+   - Spezialwerkzeug für handgezeichnete Anime-Clips (Kling 4.5 + eigener Anime-Regie-Schreiber).
+   - Feste Stil-Vorlagen → jede Einstellung hat dieselben Linien und Farben.
+   - **Natives 1080p** für 2,5 Credits/s (Flash-Test lief nur in 720p). 480p-Entwurf für 1 Credit/s, später auf 1080p fertigstellen.
+   - Zeichnungen pro Sekunde wählbar (24 flüssig, 12 = klassischer Anime-Look „on twos“).
+2. **Figuren neu im gleichen Zeichenstil** mit Anime Cast (1,75 Credits/Blatt, 2K, Vorder-/Rückansicht + Porträt), Orte mit Anime Locations (1,75).
+3. **Stil-Vorlage** (Kandidaten):
+   - **★ „Handgezeichneter Anime-Film“** (Kinofilm-Look wie die Referenzen)
+   - „Düsteres Sakuga“ (härter, mehr Tusche, Kampfszenen)
+   - „Shounen-Action“ (heller, TV-Kampfanime)
+4. **Licht- und Farbdrehbuch**
+   - Jede Einstellung hat **ein starkes Lichtereignis**: tiefe Sonne im Gegenlicht, Blitz, leuchtendes Drachenauge, Energie.
+   - Warm gegen kalt: Gold/Orange gegen Türkis/Blau.
+   - Volle Helligkeitsspanne von tiefem Schwarz bis Weiß. Kein dunkles, einfarbiges Bild länger als 0,5 s.
+   - Luft: Gischt und Wassertropfen im Gegenlicht, Wind in Haaren und Kleidung, Hitzeflimmern bei Energie. Immer dieselbe Windrichtung und Sonnenposition.
+5. **Neuer Schnitt-Filter (scharf statt weich)**
+   - Kein Weichzeichner-Glow, kein Korn, keine starke Vignette.
+   - S-Kurve für Kontrast, +25 % Sättigung, leichtes Nachschärfen (CAS).
+   - Export 1080×1920, hohe Bitrate. Auf TikTok „HD hochladen“ aktivieren.
+6. **Prompt im Regie-Format des Studios**
+   - Reihenfolge: SOUND · REFERENCES · CHARACTERS · EDITING · LOOK · SHOTS · TALK.
+   - Statt Adjektiven konkrete Zeichenentscheidungen: Tuschelinie, harte Schattenkante, Glanzlicht, Verwischung schneller Glieder (Smear), 2–3 kontrastreiche Tuscheframes beim härtesten Treffer.
+
+## 3. Tempo & Länge – nie langweilig
+
+- **Pro Folge 30–40 s** statt 60 s. TikTok belohnt Zuschauer, die bis zum Ende bleiben.
+- Spätestens alle 2 s passiert etwas. Kein Bild steht still.
+- **Kalter Einstieg:** Sekunde 0–1 zeigt das stärkste Bild der Folge (z. B. aufreißendes Auge, gespaltener Himmel), dann erst die Geschichte.
+- **Andeutung statt Erklärung** (Wunsch Nutzer): keine sichtbaren Schallringe unter Wasser. Stattdessen nur feine Anime-Zeichen, die aufmerksame Zuschauer verstehen:
+  1. Ein dünner Wellenring an der Oberfläche unter seinem Schuh.
+  2. Ein kaum sichtbares Zittern läuft durch die Lichtstrahlen in der Tiefe.
+  3. Sandkörner heben sich am Grund, ein Barthaar des Drachen zuckt.
+  4. Das Auge reißt auf.
+- Ende jeder Folge = Cliffhanger plus Schlussbild, das zum Anfang zurückführt (Loop).
+
+| Folge | Länge | Inhalt |
+| --- | --- | --- |
+| 1 „Das Erwachen“ | ~35 s | Schritte → Auge → Ausbruch → Kuppel-Schild → verfehlter Schlag spaltet den Himmel → Seedrache niedergeschlagen, Wassersäule → Brüllen des Himmelsdrachen (Silhouette) |
+| 2 „Der Schwarm“ | ~35 s | Himmelsdrache brüllt → Schwarm → reine Kampfkunst, Mini-Drachen springen übers Wasser und versinken → Drache gegen Klippe → Blickduell; Meister schaut einmal von hinten zu |
+| 3 „Das Gleichgewicht“ | ~40 s | Die Drachen prallen aufeinander → 70 % Kraft → er beruhigt beide → Gleichgewicht zwischen Meer und Himmel |
+| **Gesamt** | **~110 s** | |
+
+## 4. Budget V3
+
+| Posten | Credits |
+| --- | --- |
+| Vorproduktion: Blätter Schüler, Meister, Seedrache, Himmelsdrache, Mini-Drache, Ozean, Klippe, Wut-/Kraft-Varianten (~10 × 1,75) | ~18 |
+| Folge 1: ~45 s Rohmaterial in 1080p (2,5/s) + Entwürfe nur für Kampfszenen + 15 % Puffer für Wiederholungen | ~150 |
+| Folge 2 | ~150 |
+| Folge 3 | ~160 |
+| Musik (3 × ElevenLabs ~60 s) | ~27 |
+| **Gesamt** | **~505** (Budget 500–900 ✓, Rest = Reserve) |
+
+## 5. Phase 2 V3 – Stil- & Qualitätstest (nur nach Ja)
+
+**Inhalt (~34 Credits):**
+- 3 Blätter für den Schüler in den 3 Stil-Kandidaten, damit der Nutzer den Stil wählt: 5,25
+- Seedrache + Ozean mit Felsinseln im Film-Stil: 3,5
+- 10-s-Testclip, 1080p, Anime Studio, Film-Stil: 25
+
+Der Testclip beginnt wie der Flash-Test, endet aber mit Action statt Stillstand:
+
+```text
+SOUND. No music. Soft wind over open sea, one light wet footstep tap, a deep low hum under water, then a roar, crashing water and a glassy impact boom.
+REFERENCES. @image1 the young fighter. @image2 the sea dragon. @image3 open ocean with dark rock islands at sunset.
+10-second anime scene. A young fighter walks across the calm sea surface; far below, a sleeping sea dragon senses his steps, wakes and bursts out to strike him.
+CHARACTERS. The young fighter (@image1) walks ON TOP of the water as if it were glass: black soles rest exactly on the surface, shoes and ankles dry, a clear mirror reflection directly under his feet, only one thin ripple ring per step. He never sinks. The sea dragon (@image2) keeps its exact head, horns, scales and glowing turquoise eyes.
+EDITING. Exactly 6 shots at the written times. Hard cuts, match on motion. Sun always behind the fighter, wind from the left.
+LOOK. Theatrical hand-drawn anime feature film. Clean confident ink lines, hard-edged two-tone cel shadows, crisp white specular glints on the water, richly painted sky. Low golden sun backlights him: warm orange rim light against cool teal sea, deep blacks, bright highlights. Spray drops sharp and backlit. Fast motion smeared on the arc, silhouettes crisp at contact. No haze, no soft blur.
+SHOTS.
+1 (0–1.5s) LOW CLOSE at water level, sun behind. His black shoe sets down on the glassy surface. One thin ring spreads outward. The reflection mirrors the sole.
+2 (1.5–3s) EXTREME WIDE from deep below looking up: his tiny dark silhouette stands on the bright, sunlit ceiling of water. Sunbeams fall into the deep. A faint tremor runs down through the beams.
+3 (3–4.5s) DARK CLOSE on the sleeping dragon's closed eyelid, lit by one thin sunbeam. A few grains of sand lift. A long whisker twitches.
+4 (4.5–5.5s) EXTREME CLOSE. The eye snaps open: glowing turquoise iris, the slit pupil contracts.
+5 (5.5–7.5s) WIDE on the surface behind the fighter. The sea bulges and explodes upward. The dragon erupts in a towering column of white water, spray lit gold by the sun.
+6 (7.5–10s) MEDIUM LOW on the fighter. The open jaws dive at him. He snaps one palm up. A translucent turquoise hexagon dome flashes into being. The jaws slam into it, two stark black-and-white ink impact frames, a shockwave ring flattens the sea around the dome. He does not move.
+TALK. No dialogue, no captions.
+```
+
+**Bestehen nur, wenn:**
+- Kantenschärfe ≥ 10 (Referenz-Niveau)
+- 0 Physikfehler
+- Action bis zur letzten Sekunde
+- Figur stimmt mit dem Blatt überein
+- Kein dunkles, einfarbiges Bild länger als 0,5 s
+
+Danach: Stil festlegen → restliche Blätter → Folge 1.
