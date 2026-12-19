@@ -66,3 +66,38 @@ Danach (neues Ja nötig): beste Takes auf 1080p (44 s × 2,5 = 110) + Musik/SFX 
 - TikTok/YouTube-Videos kann ich in dieser Umgebung nicht abspielen; die Analyse stützt sich auf Studio-Anleitung, Fachartikel und unsere früheren Messungen der Referenz-TikToks.
 - Drachen-Aussehen kommt in den Renders aus dem Text (Referenzbilder würden 16:9 erzwingen) → kleine Abweichungen möglich; deshalb 2 Takes.
 - Kinofilm-Niveau ist nicht garantiert, aber die Methode behebt die drei Hauptfehler direkt.
+
+## 7. Neue Referenz: KI-Fan-Clip „Luffy ✘ Naruto" (Kling AI, 45 s) – Analyse
+
+Fremde Figuren → nur Machart übernehmen, nichts kopieren.
+
+| Messwert | Referenz (Kling-Clip) | Unsere Folge 1 V4 |
+| --- | --- | --- |
+| Länge | 45 s, 16:9, nur 1024×576 | 37,9 s, 9:16 |
+| Schnitte (inkl. Blitze) | 75 → Ø 0,6 s, aber in **Salven** (2,5–4,6 s, 7–7,6 s, 10–11 s, 33–36 s, 42–43 s) mit ruhigen 2–4-s-Einstellungen dazwischen | gleichmäßig alle ~1,15 s |
+| Bewegung (Ø Bildänderung) | **21,97** | 11,37 |
+| Schnelle Momente | **48 %** | 25,5 % |
+| Neue Bilder | 99 % | 98 % |
+| Dunkler Bildanteil | **55 %** | 32 % |
+| Sättigung | 156 | 127 |
+
+**Warum es besser wirkt (die 8 Unterschiede):**
+1. **Licht kommt aus der Energie.** Die Welt ist dunkel (Nacht, Teal/Blau), hell sind nur Feuer, Blitz und Aura → Auge weiß sofort, wohin. Bei uns: alles gleich hell (Goldene Stunde überall), kein Blickpunkt.
+2. **Komplementärfarben:** Orange-Gold gegen dunkles Teal, später Violett/Magenta. Bei uns: viele Mitteltöne.
+3. **Effekte füllen das Bild** (50–100 % der Fläche). Bei uns sind Schild, Welle, Riss klein.
+4. **Extreme Einstellungsgrößen:** Faust/Auge/Zähne/Fuß im Großformat, dann winzige Figuren von ganz oben, Krater von oben, Blick nach unten aus dem Himmel. Bei uns: fast alles Halbtotale auf gleicher Distanz.
+5. **Impact-Bilder in 3 Varianten:** weißer Blitz auf Schwarz, Tusche-Negativ, reine Linienzeichnung ohne Farbe.
+6. **Ständige Steigerung:** Schlagabtausch → Verwandlung → Luftkampf → Krater → Riesenkugel → kosmischer Maßstab → zurück zum Stand-off. Jede Einstellung ist eine neue Idee.
+7. **Nur die Spitzen werden gezeigt:** Jede Einstellung beginnt schon in voller Bewegung. Die ruhigen Anfänge der KI-Clips sind weggeschnitten. Bei uns waren Clip-Anfänge (Standbild „erwacht") sichtbar.
+8. **Schnitt auf Musik:** Salven auf den Beat, Ruhe vor dem großen Treffer.
+
+Fazit: Der Clip ist kein durchgehender Render, sondern eine **Highlight-Montage aus vielen kurzen KI-Clips**, deren Startbilder als dunkle Kino-Standbilder gestaltet sind. Die Qualität kommt zu 70 % aus Bildgestaltung (Licht, Farbe, Einstellungsgröße, Effektgröße) und Schnitt, nicht aus der Auflösung.
+
+## 8. Überarbeitete Methode (V4.1)
+
+1. **Neues Farbdrehbuch:** Sturm-Dämmerung statt Goldene Stunde – dunkle Teal-See, schwere Wolken. Licht nur aus: türkisem Schild, goldenem Himmelsriss, blauen Drachenaugen und einer **Signatur-Aura des Helden (weiß-gold)**. Palette `storm`.
+2. **Stil:** „Handgezeichneter Anime-Film" (`film`) oder „Leuchtende Elemente" (`glow`) statt Schraffur – im Bild-Test vergleichen.
+3. **Einstellungsliste mit Extremen:** je Szene mind. 2 Großaufnahmen (Auge, Faust, Fuß auf Wasser, Zähne), 1 Vogelperspektive, 1 Froschperspektive, 1 reine Effekt-Einstellung.
+4. **Effekte riesig:** Kuppel, Druckkegel und Riss füllen das halbe Bild.
+5. **Highlight-Schnitt:** pro Clip nur die beste Spitze (0,5–2 s), nie den ruhigen Start; Salven + Ruhe, auf Musik geschnitten; 3 Arten Impact-Bilder.
+6. **Steigerung:** Erwachen → Schild → Kuppel-Explosion → Kombo → Himmelsriss → Wassersäule → Himmelsdrache (größter Maßstab zum Schluss).
