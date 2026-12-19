@@ -51,7 +51,7 @@ die Mitte und die Gerechtigkeit zwischen Meer und Himmel.
 | # | Sek. | Einstellung | Prompt (Englisch) |
 | --- | --- | --- | --- |
 | 1 | 4 | Totale: Ozean im Morgengrauen, zwei Figuren auf einer Felsinsel (der Meister hat ihn hergebracht) | Aerial drone shot over an endless ocean at dawn, small rocky islets, two martial artists standing on a rock island, slow push-in |
-| 2 | 4 | **Einzige Meister-Szene:** Meister mit verschränkten Armen im Vordergrund auf dem Felsen, sieht von hinten zu, wie der Schüler aufs Wasser tritt. Text: „Zeig mir, wie stark du geworden bist.“ | Over-the-shoulder from behind the white-haired master with crossed arms on a rock, faint golden aura, watching his student step onto the ocean water |
+| 2 | 4 | **Einzige Meister-Szene:** Meister mit verschränkten Armen im Vordergrund auf dem Felsen, sieht von hinten zu, wie der Schüler aufs Wasser tritt. Kein Text, kein Dialog. | Over-the-shoulder from behind the white-haired master with crossed arms on a rock, faint golden aura, watching his student step onto the ocean water |
 | 3 | 4 | Schüler bindet die Bandagen, geht in Trainingsstellung, Wellenringe | The student tightens his hand wraps and slides into a martial arts stance on the water, ripples spreading from his feet |
 | 4 | 3 | Unter Wasser: riesiger Schatten steigt auf | Underwater shot looking up at the hero's feet, a colossal serpentine shadow rising fast from the deep |
 | 5 | 4 | ★ Seedrache bricht hinter ihm hervor, Maul offen | The sea dragon explodes out of the ocean behind the hero, jaws wide open, massive spray, low angle |
@@ -239,7 +239,6 @@ eigene Musik 60 Sek. (ElevenLabs Music) = 8,72 Credits.
 | Kling-Entwürfe 18 Sek. (inkl. Wiederholungen) | 18–36 |
 | Kling final 1080p, 18 Sek. | 45 |
 | Seedance Einstellung 5 (Seedrache bricht hervor) | 28–56 |
-| Stimme Meister („Zeig mir, wie stark du geworden bist.“) | 0,3 |
 | **Summe** | **~110–155 (realistisch ~135)** |
 
 **Ganze Folge 1 (~59 Sek.):** ~330–460 Credits (realistisch ~395), inkl. eigener Musik.
@@ -278,3 +277,14 @@ Vorschlag zur Umsetzung (★ Empfehlung):
 
 **Offen:** Der Meister braucht ein neues Aussehen, weil der Schüler jetzt weiße Haare hat
 (sonst verwechselt man die beiden). Name des Schülers. Ort und Tageszeit, Himmelsspalt, Ton.
+
+## 14. Grundregeln Ton und Erzählweise (Stand 19.12.2026)
+
+- **Kein Dialog, keine Namen, keine Erzählerstimme.** Nur Kampf, epische Animation, Effekte.
+- **Ton:** epische Musik + Soundeffekte (Treffer, Wind, Wasser, Explosionen) + Drachenschreie.
+- **Quellen für Ton:**
+  - Seedance-Einstellungen erzeugen ihren Ton gleich mit (ohne Aufpreis).
+  - Drachenschreie und Effekte aus der Epidemic-Sound-Bibliothek in Higgsfield
+    (Suche kostenlos, z. B. „Roars Dragon“ vorhanden; Download nur nach Freigabe).
+  - Musik: eigene Musik (~9 Credits/Min., überall nutzbar) oder TikTok-Bibliothek (0 Credits, nur TikTok).
+- **Meister:** Aussehen wird später entschieden, vorher kommen Pinterest-Inspirationen.
