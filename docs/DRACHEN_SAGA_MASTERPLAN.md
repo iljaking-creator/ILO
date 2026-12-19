@@ -451,3 +451,49 @@ Gewählte Startbilder: 1-V1, 2-V1, 3-V1, 4-V1, 5-V1, 6-V2. Video: `entwuerfe/vid
 Seedance-Ausbruch mit Ton sehr stark, Kling-Clips sauber und ruhig. Kling liefert auch eigenen Umgebungston.
 **Schwächen:** Einstellung 4 zeigt nackte Füße statt Schuhe. Einstellung 6: Augenzucken nur leicht.
 Einstellung 1: Kamerafahrt sehr dezent.
+
+## 20. Korrekturen nach Testlauf (Wunsch 19.12.2026)
+
+**Neue feste Regeln:**
+1. **Kein Tattoo** beim Schüler (Charakterblatt wird ohne Tattoo neu erstellt; Volle-Kraft-Zeichen = nur Siegel-Augen + Aura).
+2. **Er läuft AUF dem Wasser, nie IM Wasser.** Fehler im Test: In Einstellung 2 und 3 standen die Füße bis zum Knöchel im Wasser.
+3. **Bildlogik prüfen:** Jedes Startbild wird vor dem Video auf Physik geprüft (Füße, Spiegelung, Blickrichtung, Größenverhältnis).
+
+**Physik-Block Wasserlaufen (wörtlich in jeden Prompt, in dem er auf dem Wasser steht):**
+`He stands and walks ON TOP of the water surface as if it were solid glass: the black soles of his shoes rest exactly on the surface line, his shoes and ankles are completely dry and fully visible above the water, a clear mirror reflection of him appears directly below his feet, and only thin concentric ripple rings spread from each point of contact. He never sinks, never wades, no water around his ankles.`
+
+**Neue Erzähllogik Einstellung 4 (Drache hört die Schritte):**
+4a: Blick von unten – Schuhsohlen drücken kleine Dellen in die Wasseroberfläche, jeder Schritt schickt Schallwellen-Ringe nach unten.
+4b: Tief unten liegt der Drache, die Schallwelle erreicht ihn, sein Auge öffnet sich, er hebt den Kopf und schaut nach oben zu den Schritten.
+Danach Einstellung 5 (Ausbruch).
+
+### Einstellung 2 (neu) – Kling 4.5, 4 s
+**Startbild** (Ref: Meister-Blatt, Schüler-Blatt ohne Tattoo): wie Abschnitt 18, Schüler hat gerade einen Fuß auf die Wasseroberfläche gesetzt, + Physik-Block.
+**Video:** `Very slow dolly-in over the old master's shoulder. The master does not move, arms stay crossed; only his silver hair, fur collar and haori sway, tiny golden-white particles drift up from his outline. The young student walks calmly forward away from the rock across the top of the water. [Physik-Block] Each step lands with a soft tap and sends a clean ripple ring outward. [Verbote]`
+
+### Einstellung 3 (neu) – Kling 4.5, 4 s
+**Startbild:** wie Abschnitt 18 (Kamera knapp über dem Wasser, Sohlen und Spiegelbild sichtbar) + Physik-Block, ohne Tattoo.
+**Video:** wie Abschnitt 18 + Physik-Block: `when he slides into the stance, his feet glide across the surface like on ice, they never break through it.`
+
+### Einstellung 4a (neu) – Kling 4.5, 3 s – Schritte von unten
+**Startbild** (Ref: Schüler-Blatt):
+`[Stil-Block]. Underwater view from about ten metres below, looking straight up at the bright golden water surface. On the surface, seen from below, the black soles of two shoes press two small dimples into the underside of the surface; above the surface, blurred and wavy through the water, the dark silhouette of the young man standing ON the water. No part of him is below the surface. From each footprint, concentric rings spread across the surface and faint glowing turquoise sound-wave rings pulse downward into the deep. God rays. The lower half of the frame is empty dark blue depth.`
+**Video:** `One foot slides into a wide stance on the surface; with every step a new set of glowing circular sound-wave rings pulses downward from the soles into the deep, the rings growing wider as they sink toward the camera. Camera slowly sinks deeper. The feet stay on top of the surface and never enter the water. [Verbote]`
+
+### Einstellung 4b (neu) – Kling 4.5, 3 s – Drache hört es
+**Startbild** (Ref: Seedrache-Blatt B):
+`[Stil-Block]. Deep ocean abyss in dark blue-black, faint god rays from far above. The colossal sea dragon lies coiled asleep in the darkness, eyes closed, violet fin edges dim. Far above, at the tiny bright surface, two small dark footprints with rings. A faint glowing turquoise sound-wave ring is arriving from above.`
+**Video:** `A glowing circular sound-wave ring descends from above and passes over the sleeping dragon's head. Its huge eye snaps open, glowing bright blue, and the violet fin edges light up. The dragon slowly lifts its head and looks straight up toward the tiny footsteps on the bright surface far above. Camera slowly pushes in on its head. [Verbote]`
+
+### Einstellung 5 (neu) – Seedance 2.6, 720p, 4 s
+Startbild und Video wie Abschnitt 18, ohne Tattoo, + Physik-Block (er steht auf dem Wasser, Spiegelbild unter ihm).
+
+### Einstellung 6 (neu) – Kling 4.5, 3 s, mit Start- und Endbild
+Startbild = bisheriges 6-V2. **Endbild:** dasselbe Bild, nur `his eye looks sharply sideways to the edge of the frame, pupil narrowed, brow tensed`. So ist das Augenzucken garantiert.
+
+**Kosten-Optionen:**
+| Option | Inhalt | Credits |
+| --- | --- | --- |
+| ★ 1 | Blatt ohne Tattoo (2) + Startbilder 2, 3, 4a, 4b, 5 je 2 (10) + Endbild 6 (2) + Videos 2, 3, 4a, 4b, 6 Kling (42,5) + 5 Seedance (28) + Musik 25 s (~3,6) | ~88 |
+| 2 | wie 1, aber Einstellung 5 und 6 bleiben (Tattoo von hinten in 5 klein sichtbar) | ~49 |
+| 3 | nur Wasserlaufen: Blatt (2) + Startbilder 2, 4a, 4b (6) + Videos (25) + Musik (~3,6); Tattoo bleibt in 3 und 5 | ~37 |
