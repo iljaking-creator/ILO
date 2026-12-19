@@ -336,3 +336,43 @@ hand-inked Japanese manga artwork turned into TV anime key animation: G-pen and 
   - Endbild = Moment höchster Action
   - Halten im Schnitt kürzen
 - **L3:** Der Manga-Look der Schlüsselbilder (Schraffur, Rasterton, Tusche) bleibt im Video erhalten → wirkt deutlich weniger nach KI.
+
+## 16. Folge 1 V4 – Storyboard nach Studio-Methode (siehe `docs/ANIME_STUDIO_HANDBUCH.md`)
+
+Stil: Anime Studio „Schraffierte Posen-Oper“, 24 Zeichnungen/s, 480p-Entwurf, 9:16.
+Schlüsselbilder: Seedream 5.5, 2K, Manga-Look-Block.
+**Endbilder werden aus dem Startbild erzeugt** (Layout-Regel), damit die Kamera gleich bleibt.
+
+| Clip | Start-Key → End-Key | s | Inhalt |
+| --- | --- | --- | --- |
+| V1 | S1 | 3 | Er geht auf dem Wasser auf uns zu, Wellenringe, Wind |
+| V3 | S3 | 3 | Von unten: Silhouette auf der leuchtenden Wasseroberfläche, ein feines Zittern läuft durch die Lichtstrahlen |
+| V4 | S4 → E4 | 3 | Schlafendes Auge → reißt auf |
+| V5 | S5 → E5 | 4 | Meer wölbt sich hinter ihm → Drache bricht aus, er schielt zur Seite, Grinsen |
+| V6 | S6 → E6 | 4 | Kiefer stürzen herab → prallen auf seine Hand, Sechseck-Kuppel, Füße rutschen |
+| V8 | S8 → E8 | 4 | Kuppel explodiert → **ganzer Drache** (voller Körper) fliegt zurück ins Meer |
+| V9 | S9 → E9 | 3 | Sprint übers Wasser → er rennt den Drachenhals hinauf |
+| V10 | K1 → K2' | 3 | Rechte Faust holt aus → rechte Faust gestreckt, Drache weicht aus, Druckwelle aus **derselben** Faust, Drache schaut schockiert |
+| V11 | S11 | 3 | Froschperspektive: Riss durch die ganze Wolkendecke (Diagonale), goldenes Licht |
+| V12 | S12 → E12 | 3 | Drehung in der Luft → Ferse trifft Drachenkopf seitlich |
+| V13 | S13 | 3 | Drache kracht ins Meer, riesige Wassersäule |
+| V14 | S14 | 3 | Landung auf einem Knie auf dem Wasser, Gischtregen |
+| V15 | S15 | 4 | Himmelsdrache steigt durch den Riss herab, er schaut auf |
+
+**Kosten:**
+
+| Posten | Credits |
+| --- | --- |
+| 19 Schlüsselbilder × 1,5 | 28,5 |
+| Himmelsdrache-Blatt neu (vierbeinig, Stil Schraffur) | 1,75 |
+| 43 s Video-Entwurf × 1 | 43 |
+| **Summe** | **73,25** (Freigabe ~75) |
+
+**Ablauf:**
+1. Start-Keys + Himmelsdrache-Blatt
+2. Sakkan-Prüfung
+3. End-Keys (aus Start-Keys)
+4. Sakkan-Prüfung
+5. Videos
+6. Prüfung
+7. Schnitt + Compositing
