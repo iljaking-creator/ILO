@@ -24,6 +24,7 @@ ganz ohne Schlüssel (Demo-Modus), echter Bot mit `ANTHROPIC_API_KEY`, echte Med
 | [`ARCHITECTURE.md`](./ARCHITECTURE.md) | Systemarchitektur, Datenfluss, vollständige Dateikarte (was macht welche Datei). |
 | [`STATUS.md`](./STATUS.md) | Aktueller Stand: was fertig ist, was verifiziert wurde, was hinter Schlüsseln/Zugängen blockiert ist, nächste mögliche Schritte. |
 | [`RUNBOOK.md`](./RUNBOOK.md) | Betrieb: lokal starten, Modi, Umgebungsvariablen, Troubleshooting. |
+| [`VIDEO_PLAYBOOK.md`](./VIDEO_PLAYBOOK.md) | Animierte Erzähl- und Werbevideos: Regeln von Amateur bis Meister, Ablauf, kostenlose lokale Werkzeuge mit Lizenzen, Testergebnis, Auftrag für die nächste Sitzung. |
 
 ## Verwandte Dateien im Repo-Root
 

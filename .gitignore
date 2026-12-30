@@ -13,3 +13,8 @@ web/clips/*.mp4
 # Local secrets — never commit real credentials
 .env
 .env.local
+
+# Motion-Test: erzeugte Dateien (Stimme, Bild, Ton)
+local/motion/out/
+local/motion/.venv/
+local/motion/*.onnx*

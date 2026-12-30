@@ -1,0 +1,16 @@
+{
+  "_comment": "Einzige Quelle fuer Text, Stimme und Untertitel. 'say' = was die Stimme spricht, 'show' = was im Bild steht, 'pause' = Stille danach (Sekunden).",
+  "lead_in": 0.35,
+  "tail": 1.5,
+  "lines": [
+    { "id": "uhr",     "say": "Zweiundzwanzig Uhr.",              "show": "22 Uhr.",                        "pause": 0.22 },
+    { "id": "zu",      "say": "Dein Laden ist zu.",               "show": "Dein Laden ist *zu.*",           "pause": 0.40 },
+    { "id": "frage",   "say": "Doch ein Kunde hat eine Frage.",   "show": "Doch ein Kunde hat eine *Frage.*", "pause": 0.18 },
+    { "id": "jetzt",   "say": "Und zwar jetzt.",                  "show": "Und zwar *jetzt.*",              "pause": 0.55 },
+    { "id": "ki",      "say": "Unser KI-Assistent antwortet sofort.", "show": "Unser KI-Assistent antwortet *sofort.*", "pause": 0.20 },
+    { "id": "nachts",  "say": "Auch mitten in der Nacht.",        "show": "Auch mitten in der *Nacht.*",    "pause": 0.75 },
+    { "id": "morgens", "say": "Und morgens liegt die Anfrage schon bereit.", "show": "Und morgens liegt die Anfrage schon *bereit.*", "pause": 0.65 },
+    { "id": "marke",   "say": "K und I Kundenwerke.",             "show": "",                               "pause": 0.20 },
+    { "id": "claim",   "say": "Immer da. Auch wenn du schläfst.", "show": "",                               "pause": 0.0 }
+  ]
+}

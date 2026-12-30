@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>K&I Motion-Test</title>
+<style>
+  @font-face { font-family: Outfit; src: url(fonts/outfit-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; }
+  html, body { margin: 0; background: #0b0f2e; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  svg { position: absolute; inset: 0; font-family: Outfit, sans-serif; }
+  #caps { position: absolute; left: 90px; right: 90px; top: 290px; height: 300px; }
+  .cap { position: absolute; inset: 0; display: flex; flex-wrap: wrap; justify-content: center; align-content: flex-start;
+         gap: 0 22px; font: 750 84px/1.12 Outfit, sans-serif; letter-spacing: -.015em; color: #fff; }
+  .mask { display: inline-block; overflow: hidden; padding: 6px 4px 14px; margin: -6px -4px -8px; }
+  .word { display: inline-block; will-change: transform; }
+  .hot { color: #ffc95c; }
+</style>
+</head>
+<body>
+<div id="stage">
+<svg viewBox="0 0 1080 1920" width="1080" height="1920">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#090d2c"/><stop offset=".55" stop-color="#251d66"/><stop offset="1" stop-color="#5a3391"/></linearGradient>
+    <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b63c9"/><stop offset=".45" stop-color="#7f9fe6"/><stop offset=".78" stop-color="#ffc194"/><stop offset="1" stop-color="#ff9d73"/></linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5747ad"/><stop offset="1" stop-color="#372b80"/></linearGradient>
+    <linearGradient id="wallDay" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1dc"/><stop offset="1" stop-color="#ffd8b0"/></linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6a3"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2152"/><stop offset="1" stop-color="#10143a"/></linearGradient>
+    <linearGradient id="me" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5cf2e3"/><stop offset="1" stop-color="#2fb7f0"/></linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#7df9ec" stop-opacity=".75"/><stop offset=".45" stop-color="#5cf2e3" stop-opacity=".22"/><stop offset="1" stop-color="#5cf2e3" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moonHalo"><stop offset="0" stop-color="#fff3cf" stop-opacity=".55"/><stop offset="1" stop-color="#fff3cf" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sunHalo"><stop offset="0" stop-color="#fff2c4" stop-opacity=".95"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ball" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#f4fffd"/><stop offset=".45" stop-color="#7df9ec"/><stop offset="1" stop-color="#23b9d9"/></radialGradient>
+    <radialGradient id="soft"><stop offset="0" stop-color="#050720" stop-opacity=".6"/><stop offset="1" stop-color="#050720" stop-opacity="0"/></radialGradient>
+    <radialGradient id="brandBg" cx=".5" cy=".42" r=".85"><stop offset="0" stop-color="#1c2c7a"/><stop offset="1" stop-color="#090d2c"/></radialGradient>
+    <clipPath id="open"><rect x="270" y="1020" width="540" height="380" rx="14"/></clipPath>
+    <clipPath id="screen"><rect x="284" y="664" width="512" height="952" rx="52"/></clipPath>
+  </defs>
+
+  <!-- Himmel -->
+  <rect width="1080" height="1920" fill="url(#night)"/>
+  <g id="stars"></g>
+  <g id="moon"><circle cx="905" cy="165" r="230" fill="url(#moonHalo)"/><circle cx="905" cy="165" r="62" fill="#fff3cf"/><circle cx="884" cy="150" r="11" fill="#efdca6"/><circle cx="922" cy="184" r="15" fill="#efdca6"/></g>
+  <rect id="day" width="1080" height="1920" fill="url(#dawn)" opacity="0"/>
+  <g id="sun" opacity="0"><circle cx="230" cy="1080" r="420" fill="url(#sunHalo)"/><circle cx="230" cy="1080" r="96" fill="#fff6d8"/></g>
+  <g id="far"></g>
+  <g id="near"></g>
+
+  <!-- Laden -->
+  <g id="shop">
+    <rect id="street" x="-600" y="1470" width="2280" height="900" fill="#17133f"/>
+    <rect id="streetDay" x="-600" y="1470" width="2280" height="900" fill="#c98a7a" opacity="0"/>
+    <ellipse cx="540" cy="1482" rx="470" ry="44" fill="url(#soft)"/>
+    <rect x="200" y="760" width="680" height="716" rx="30" fill="url(#wall)"/>
+    <rect id="wallD" x="200" y="760" width="680" height="716" rx="30" fill="url(#wallDay)" opacity="0"/>
+    <rect x="250" y="796" width="580" height="96" rx="22" fill="#151a47"/>
+    <text x="540" y="864" text-anchor="middle" font-size="60" font-weight="800" letter-spacing="7" fill="#ffc95c">DEIN LADEN</text>
+    <g clip-path="url(#open)">
+      <rect x="270" y="1020" width="540" height="380" fill="url(#warm)"/>
+      <g fill="#c9772b"><rect x="300" y="1150" width="480" height="12" rx="6"/><rect x="300" y="1270" width="480" height="12" rx="6"/></g>
+      <g id="goods"></g>
+      <g id="shutter"><rect x="270" y="1010" width="540" height="392" fill="#8d93bd"/><g id="slats"></g><rect x="270" y="1386" width="540" height="16" fill="#5d628d"/></g>
+    </g>
+    <g id="awning"></g>
+    <g id="sign"><path d="M540 1078 L478 1146 M540 1078 L602 1146" stroke="#e9ecff" stroke-width="5" fill="none"/><circle cx="540" cy="1078" r="8" fill="#e9ecff"/>
+      <g id="plate"><rect x="432" y="1142" width="216" height="104" rx="22" fill="#ff6b5e" id="plateBg"/><text id="signText" x="540" y="1214" text-anchor="middle" font-size="58" font-weight="800" fill="#fff">ZU</text></g></g>
+  </g>
+
+  <!-- Telefon -->
+  <g id="phone">
+    <ellipse cx="540" cy="1670" rx="360" ry="60" fill="url(#soft)"/>
+    <rect x="262" y="642" width="556" height="996" rx="74" fill="#05071f"/><rect x="268" y="648" width="544" height="984" rx="68" fill="#343a78"/>
+    <rect x="284" y="664" width="512" height="952" rx="52" fill="url(#glass)"/>
+    <g clip-path="url(#screen)">
+      <rect x="284" y="664" width="512" height="126" fill="#262d6b"/>
+      <text x="404" y="722" font-size="32" font-weight="700" fill="#fff">Dein Laden</text>
+      <text x="404" y="760" font-size="24" font-weight="500" fill="#9fa8e8" id="state">geschlossen</text>
+      <circle cx="346" cy="728" r="34" fill="#3c4596"/>
+      <g id="b1"><path d="M318 842 h372 a34 34 0 0 1 34 34 v84 a34 34 0 0 1 -34 34 h-372 a34 34 0 0 1 -34 -34 l0 0 v-84 a34 34 0 0 1 34 -34z" transform="translate(28 0)" fill="#fff"/><text x="346" y="904" font-size="35" font-weight="600" fill="#1b2152">Hallo! Habt ihr<tspan x="346" dy="46">morgen auf?</tspan></text></g>
+      <g id="dots"><rect x="604" y="1040" width="160" height="84" rx="42" fill="#3c4596"/><circle cx="648" cy="1082" r="11" fill="#fff"/><circle cx="684" cy="1082" r="11" fill="#fff"/><circle cx="720" cy="1082" r="11" fill="#fff"/></g>
+      <g id="b2"><rect x="330" y="1036" width="434" height="206" rx="36" fill="url(#me)"/><text x="364" y="1094" font-size="35" font-weight="650" fill="#07233a">Ja, ab 8 Uhr!<tspan x="364" dy="46">Sollen wir dich</tspan><tspan x="364" dy="46">zurückrufen?</tspan></text></g>
+      <g id="b3"><rect x="312" y="1284" width="232" height="92" rx="36" fill="#fff"/><text x="428" y="1343" text-anchor="middle" font-size="35" font-weight="600" fill="#1b2152">Ja, gern!</text></g>
+    </g>
+  </g>
+
+  <!-- Anfrage-Karte -->
+  <g id="cardShadow" opacity="0"><ellipse cx="540" cy="1626" rx="400" ry="46" fill="url(#soft)"/></g>
+  <g id="card" opacity="0">
+    <rect x="190" y="1330" width="700" height="284" rx="40" fill="#fff"/>
+    <rect x="190" y="1330" width="700" height="284" rx="40" fill="none" stroke="#e4e7fb" stroke-width="3"/>
+    <circle cx="288" cy="1430" r="50" fill="#ffd9d4"/><circle cx="288" cy="1416" r="18" fill="#ff6b5e"/><path d="M254 1462 a34 26 0 0 1 68 0z" fill="#ff6b5e"/>
+    <text x="364" y="1418" font-size="32" font-weight="650" fill="#6a72b8">Neue Anfrage</text>
+    <text x="364" y="1468" font-size="46" font-weight="780" fill="#151a47">Rückruf um 8 Uhr</text>
+    <rect x="238" y="1524" width="404" height="16" rx="8" fill="#e6e9fb"/><rect x="238" y="1558" width="280" height="16" rx="8" fill="#e6e9fb"/>
+    <g id="check"><circle cx="806" cy="1540" r="46" fill="#29c98a"/><path id="tick" d="M784 1541 l16 17 l30 -34" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g id="sparks"></g>
+
+  <!-- Markenflaeche -->
+  <g id="brand" opacity="0"><circle id="iris" cx="540" cy="960" r="10" fill="url(#brandBg)"/>
+    <g id="logo">
+      <g id="lK"><text x="330" y="960" text-anchor="middle" font-size="300" font-weight="850" fill="#fff">K</text></g>
+      <g id="lU"><text x="560" y="960" text-anchor="middle" font-size="240" font-weight="800" fill="#5cf2e3">&amp;</text></g>
+      <g id="lI"><text x="767" y="960" text-anchor="middle" font-size="300" font-weight="850" fill="#fff">I</text></g>
+      <g id="lName"><text x="540" y="1092" text-anchor="middle" font-size="86" font-weight="700" letter-spacing="3" fill="#fff">Kundenwerke</text></g>
+      <rect id="line" x="340" y="1138" width="400" height="8" rx="4" fill="#ffc95c"/>
+      <g id="lA"><text x="540" y="1244" text-anchor="middle" font-size="64" font-weight="600" fill="#cfd6ff">Immer da.</text></g>
+      <g id="lB"><text x="540" y="1326" text-anchor="middle" font-size="64" font-weight="600" fill="#cfd6ff">Auch wenn du schläfst.</text></g>
+    </g>
+  </g>
+
+  <!-- Leitobjekt: der Assistent -->
+  <g id="ghosts"></g>
+  <g id="orb"><circle id="orbHalo" r="190" fill="url(#halo)"/><g id="body"><circle r="58" fill="url(#ball)"/><g id="eyes"><ellipse cx="-17" cy="-3" rx="7.5" ry="12" fill="#0c1540"/><ellipse cx="19" cy="-3" rx="7.5" ry="12" fill="#0c1540"/></g></g></g>
+</svg>
+<div id="caps"></div>
+</div>
+<script src="../../web/vendor/gsap.min.js"></script>
+<script src="out/voice.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>
